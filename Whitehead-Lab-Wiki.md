@@ -1,5 +1,7 @@
-Welcome to the Whitehead Lab!
+# Welcome to the Whitehead Lab!
 
-Protocols
+Protocols:
+
+[Gel protocol](https://github.com/WhiteheadLab/Lab_Protocols/blob/master/Gel_Protocol.md)
 
 
