@@ -1,1 +1,2 @@
-Welcome to the Lab_Wiki wiki!
+Welcome to the Whitehead Lab wiki!
+
