@@ -1,5 +1,49 @@
 ## Spring 2016
 
+- 4/21/16
+    - Presentation: Noah
+    - Paper Discussion: NA
+    - Paper Title: Git Training
+    - Paper Link: 
+    - Notes:
+
+- 4/28/16
+    - Presentation: Jeff
+    - Paper Discussion: NA
+    - Paper Title: Git Training
+    - Paper Link: NA
+    - Notes: NA
+
+- 5/12/16
+    - Presentation: Jane
+    - Paper Discussion: Jeff
+    - Paper Title: 
+    - Paper Link: 
+    - Notes:
+
+- 5/26/16
+    - Presentation: Sara
+    - Paper Discussion: Jane
+    - Paper Title: 
+    - Paper Link: 
+    - Notes:
+
+- 6/9/16
+    - Presentation: Reid
+    - Paper Discussion: Sara
+    - Paper Title: 
+    - Paper Link: 
+    - Notes:
+
+- 6/23/16
+    - Presentation: Lisa
+    - Paper Discussion: NA
+    - Paper Title: 
+    - Paper Link: 
+    - Notes:
+
+## Spring 2016
+
 |Date|Presentation|Paper Discussion Leader|notes |      Paper Title          | Link to pdf|
 |:---:|:---:| :---:|:---:|:---:|:---:|	
 |4/21/2016|Noah|GitHub Training|
