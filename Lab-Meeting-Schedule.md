@@ -31,8 +31,8 @@
 - 6/9/16
     - Presentation: Reid
     - Paper Discussion: Sara
-    - Paper Title: 
-    - Paper Link: 
+    - Paper Title: Ambient CO2, fish behaviour and altered GABAergic neurotransmission: exploring the mechanism of CO2-altered behaviour by taking a hypercapnia dweller down to low CO2 levels
+    - Paper: [pdf](https://github.com/WhiteheadLab/Literature/blob/master/Regan%20et%20al%202016.pdf) 
     - Notes:
 
 - 6/23/16
