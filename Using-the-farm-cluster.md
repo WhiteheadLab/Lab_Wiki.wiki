@@ -32,7 +32,7 @@ For the most basic backup, do the following:
 - srun into a node with `srun -p hi --pty bash`
 - run: 
 
-    scp FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/
+     scp FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/
 
 example: 
 
