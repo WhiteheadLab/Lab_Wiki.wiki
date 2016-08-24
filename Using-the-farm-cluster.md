@@ -39,7 +39,7 @@ You can also do this in a loop, batch job, etc.
 
 ## General tips and tricks:
 
-#### to access a node directly
+### to access a node directly
 
 with 20g of memory:
 
@@ -49,7 +49,7 @@ To run R:
 
 - ```srun -p hi --mem=20000 --pty R```
 
-#### Pipe R graphics back to your screen
+### Pipe R graphics back to your screen
 
 
 
