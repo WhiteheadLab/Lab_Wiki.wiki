@@ -32,11 +32,11 @@ For the most basic backup, do the following:
 - srun into a node with `srun -p hi --pty bash`
 - run: 
 
-```scp FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/```
+    scp FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/
+
 example: 
 
-```scp CB-1_S2_L001_R1_001.fastq.gz rsbrenna@spot.
-lawr.ucdavis.edu:/Whitehead/Group/RAD_seq/Fundulus/AdmixtureMapping_2015/```
+    scp CB-1_S2_L001_R1_001.fastq.gz rsbrenna@spot.lawr.ucdavis.edu:/Whitehead/Group/RAD_seq/Fundulus/AdmixtureMapping_2015/
 
 - you will be asked for your kerberos password
 
