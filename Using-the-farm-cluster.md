@@ -9,16 +9,21 @@ For a technical overview (hardware, etc.), look [here](https://wiki.cse.ucdavis.
 - Follow RIBLAB instructions: https://github.com/RILAB/lab-docs/wiki/Setting-Up-Your-Farm-Account
 - Go to the terminal and type `ssh-keygen`
 - Just press `Enter` when prompted for 'file in which to save the key' or 'passphrase'. You do not need to change any of this information.
-- When finished, this file will be located in this directory: ~/.ssh
-- Copy this file to a location where you you can easily upload it (Mac Finder will not be able to view `.ssh`
+- When finished, the `id_rsa.pub` file should be located in the `~/.ssh` directory. Confirm this by typing this:
+```
+ls -lah ~/.ssh
+```
+and making sure the file is listed.
+
+- Copy the `id_rsa.pub` file to a location where you you can easily upload it (Mac Finder will not be able to view the `.ssh` directory.)
 
 ```
 cp ~/.ssh/id_rsa.pub ~/Documents
 ```
 
-- Then go to the account request form and upload the `id_rsa.pub` file in ~/Documents:
-
+- Then go to the account request form:
 https://wiki.cse.ucdavis.edu/cgi-bin/index2.pl
+to fill out the required information and upload the `id_rsa.pub` file.
 
 ## Backing up data
 
