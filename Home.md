@@ -1,7 +1,7 @@
 Welcome to the Whitehead Lab Wiki page! 
 
 This page serves serve as a common location for:
-* [Tips for using the farm cluster]()
+* [Tips for using the farm cluster](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Using-the-farm-cluster)
 * [wet lab protocols] (https://github.com/WhiteheadLab/Lab_Wiki/wiki/Protocols)
 * scripts related to projects
 * [Lab meeting information](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Lab-Meeting-Schedule)
