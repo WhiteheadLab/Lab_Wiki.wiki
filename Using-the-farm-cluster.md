@@ -4,6 +4,22 @@ For a general overview of using this cluster see the [Ross-Ibarra wiki page](htt
 
 For a technical overview (hardware, etc.), look [here](https://wiki.cse.ucdavis.edu/support:systems:farm).
 
+## Setting up your account on the farm cluster for the first time
+
+- Follow RIBLAB instructions: https://github.com/RILAB/lab-docs/wiki/Setting-Up-Your-Farm-Account
+- Go to the terminal and type `ssh-keygen`
+- Just press `Enter` when prompted for 'file in which to save the key' or 'passphrase'. You do not need to change any of this information.
+- When finished, this file will be located in this directory: ~/.ssh
+- Copy this file to a location where you you can easily upload it (Mac Finder will not be able to view `.ssh`
+
+```
+cp ~/.ssh/id_rsa.pub ~/Documents
+```
+
+- Then go to the account request form and upload the `id_rsa.pub` file in ~/Documents:
+
+https://wiki.cse.ucdavis.edu/cgi-bin/index2.pl
+
 ## Backing up data
 
 We have access to a server on campus: Spot. This backup actually has its own back up too. At the minimum, all raw sequence files should be backed up here. 
@@ -65,5 +81,4 @@ use `ssh -X` to log in.
 - `srunx hi --mem=###`
     - this will open an x term through a node
 - Then run R from whatever directory you want. Graphics should be piped back to your machine.
-
 
