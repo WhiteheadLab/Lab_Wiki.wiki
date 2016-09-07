@@ -7,7 +7,40 @@
     - Paper Link: 
     - Notes:
 
+- 10/7/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
 
+- 10/21/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
+
+- 11/4/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
+
+- 11/18/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
+
+- 12/2/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
 
 ## Spring 2016
 
