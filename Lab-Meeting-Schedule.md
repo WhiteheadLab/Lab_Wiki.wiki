@@ -1,3 +1,14 @@
+# Fall 2016
+
+- 9/23/16
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+    - Paper Link: 
+    - Notes:
+
+
+
 ## Spring 2016
 
 - 4/21/16
