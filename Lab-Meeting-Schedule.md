@@ -17,7 +17,7 @@ Meetings are every other Friday at 9am in Meyer 4206.
     - Notes:
 
 - 10/21/16
-    - Presentation: Sara 
+    - Presentation: Lisa 
     - Paper Discussion: Jeff
     - Paper Title:
     - Paper Link: 
@@ -38,7 +38,7 @@ Meetings are every other Friday at 9am in Meyer 4206.
     - Notes:
 
 - 12/2/16
-    - Presentation: Lisa
+    - Presentation: Sara
     - Paper Discussion: Jane
     - Paper Title:
     - Paper Link: 
