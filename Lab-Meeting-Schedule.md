@@ -1,43 +1,45 @@
 # Fall 2016
 
+Meetings are every other Friday at 9am in Meyer 4206.
+
 - 9/23/16
-    - Presentation:
-    - Paper Discussion:
-    - Paper Title:
+    - Presentation: Summer catch up
+    - Paper Discussion: Reid
+    - Paper Title: tbd
     - Paper Link: 
     - Notes:
 
 - 10/7/16
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Jane
+    - Paper Discussion: Lisa
     - Paper Title:
-    - Paper Link: 
+    - Paper Link:
     - Notes:
 
 - 10/21/16
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Sara 
+    - Paper Discussion: Jeff
     - Paper Title:
     - Paper Link: 
     - Notes:
 
 - 11/4/16
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Jeff
+    - Paper Discussion: Reid
     - Paper Title:
     - Paper Link: 
     - Notes:
 
 - 11/18/16
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Reid
+    - Paper Discussion: Sara
     - Paper Title:
     - Paper Link: 
     - Notes:
 
 - 12/2/16
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Lisa
+    - Paper Discussion: Jane
     - Paper Title:
     - Paper Link: 
     - Notes:
