@@ -25,7 +25,7 @@ Meetings are every other Friday at 9am in Meyer 4206.
 
 - 11/4/16
     - Presentation: Jeff
-    - Paper Discussion: Reid
+    - Paper Discussion: Yunwei
     - Paper Title:
     - Paper Link: 
     - Notes:
