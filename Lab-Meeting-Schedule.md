@@ -5,8 +5,13 @@ Meetings are every other Friday at 9am in Meyer 4206.
 - 9/23/16
     - Presentation: Summer catch up
     - Paper Discussion: Reid
-    - Paper Title: tbd
+    - Paper Title:
+        - Hoban et al: Finding the Genomic Basis of Local Adaptation:Pitfalls, Practical Solutions, and
+Future Directions
+        - Lowry et al: Breaking RAD: an evaluation of the utility of restriction site associated DNA sequencing for genome scans of adaptation 
     - Paper Link: 
+        - [Hoban et al](https://github.com/WhiteheadLab/Literature/blob/master/Hoban_etal_2016.pdf)
+        - [Lowry et al](https://github.com/WhiteheadLab/Literature/blob/master/Lowry_et_al-2016-Molecular_Ecology_Resources.pdf)
     - Notes:
 
 - 10/7/16
@@ -79,7 +84,9 @@ Meetings are every other Friday at 9am in Meyer 4206.
     - Paper Discussion: Sara
     - Paper Title: 
         - Regan et al. 2016. Ambient CO2, fish behaviour and altered GABAergic neurotransmission: exploring the mechanism of CO2-altered behaviour by taking a hypercapnia dweller down to low CO2 levels
-    - Paper: [pdf](https://github.com/WhiteheadLab/Literature/blob/master/Regan%20et%20al%202016.pdf) 
+    - Paper Link: 
+        - [pdf](https://github.com/WhiteheadLab/Literature/blob/master/Regan%20et%20al%202016.pdf) 
+        - 
     - Notes:
 
 - 6/23/16
