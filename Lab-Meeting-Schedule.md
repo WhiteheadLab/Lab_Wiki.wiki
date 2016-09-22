@@ -6,9 +6,12 @@ Meetings are every other Friday at 9am in Meyer 4206.
     - Presentation: Summer catch up
     - Paper Discussion: Reid
     - Paper Title:
-        - [Hoban et al](https://github.com/WhiteheadLab/Literature/blob/master/Hoban_etal_2016.pdf): Finding the Genomic Basis of Local Adaptation:Pitfalls, Practical Solutions, and
+        - Hoban et al: Finding the Genomic Basis of Local Adaptation:Pitfalls, Practical Solutions, and
 Future Directions
-        - [Hoban et al](https://github.com/WhiteheadLab/Literature/blob/master/Hoban_etal_2016.pdf): Breaking RAD: an evaluation of the utility of restriction site associated DNA sequencing for genome scans of adaptation 
+        - Lowry et al: Breaking RAD: an evaluation of the utility of restriction site associated DNA sequencing for genome scans of adaptation 
+    - Paper Link: 
+        - [Hoban et al](https://github.com/WhiteheadLab/Literature/blob/master/Hoban_etal_2016.pdf)
+        - [Lowry et al](https://github.com/WhiteheadLab/Literature/blob/master/Lowry_et_al-2016-Molecular_Ecology_Resources.pdf)
     - Notes:
 
 - 10/7/16
