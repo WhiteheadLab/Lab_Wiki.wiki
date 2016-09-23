@@ -14,8 +14,7 @@ Future Directions
 - 10/7/16
     - Presentation: Jane
     - Paper Discussion: Lisa
-    - Paper Title:
-    - Paper Link:
+    - Paper Title: [Levin et al. 2012 Comprehensive comparative analysis of strand-specific RNA sequencing methods. Nature Methods. doi:10.1038/nmeth.1491 (http://www.nature.com/nmeth/journal/v7/n9/abs/nmeth.1491.html)
     - Notes:
 
 - 10/21/16
