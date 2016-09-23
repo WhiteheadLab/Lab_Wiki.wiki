@@ -14,7 +14,7 @@ Future Directions
 - 10/7/16
     - Presentation: Jane
     - Paper Discussion: Lisa
-    - Paper Title: [Conesa et al 2016. A survey of best practices for RNA-seq data analysis.](http://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
+    - Paper Title: [Conesa et al 2016. A survey of best practices for RNA-seq data analysis. Genome Biol. 2016 Aug 26;17(1):181.](http://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
     - Notes:
 
 Extra reading (relevant, but not to focus on for lab meeting discussion):
