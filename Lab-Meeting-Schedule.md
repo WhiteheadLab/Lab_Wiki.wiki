@@ -26,6 +26,7 @@ Extra reading (relevant, but not to focus on for lab meeting discussion):
     - Paper Discussion: Jeff
     - Paper Title: [RAD sequencing reveals within-generation polygenicselection in response to anthropogenic organic and metalcontamination in North Atlantic Eels](http://onlinelibrary.wiley.com/doi/10.1111/mec.13466/epdf) 
     - Notes: Short paper (Jane short QE presentation)
+    - Optional paper:[Random forests for genomic data analysis](http://ac.els-cdn.com/S0888754312000626/1-s2.0-S0888754312000626-main.pdf?_tid=0eea298c-94c0-11e6-ad3c-00000aacb361&acdnat=1476746508_66f83bc5c99c73a36833344613fac38f)
 
 - 11/4/16
     - Presentation: Jeff
