@@ -50,7 +50,7 @@ Here is the relevant information for the server:
 For the most basic backup, do the following:
 
 - log into farm
-- srun into a node with `srun -p hi --pty bash`
+- srun into a node with `srun -p high -t 24:00:00 --pty bash`
 
 run:  
 
@@ -70,11 +70,11 @@ You can also do this in a loop, batch job, etc. Plus a wild card works if you're
 
 with 20g of memory:
 
-- ```srun -p hi --mem=20000 --pty bash```
+- ```srun -p high -t 24:00:00 --mem=20000 --pty bash```
 
 To run R:
 
-- ```srun -p hi --mem=20000 --pty R```
+- ```srun -p high -t 24:00:00 --mem=20000 --pty R```
 
 ### Pipe R graphics back to your screen
 
@@ -83,7 +83,7 @@ srunx currently doesn't work, looking into it...
 use `ssh -X` to log in. 
 - This should pull up an xterm. You can also use -Y
 - To test if your X11 connection is working, type `xeyes`. A set of eyeballs should pop up on your screen. They will follow your mouse. If these don't appear, [look here](http://dyhr.com/2009/09/05/how-to-enable-x11-forwarding-with-ssh-on-mac-os-x-leopard/) for help. 
-- `srunx hi --mem=###`
+- `srunx high -t 24:00:00 --mem=###`
     - this will open an x term through a node
 - Then run R from whatever directory you want. Graphics should be piped back to your machine.
 
