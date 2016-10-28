@@ -78,8 +78,6 @@ To run R:
 
 ### Pipe R graphics back to your screen
 
-srunx currently doesn't work, looking into it...
-
 use `ssh -X` to log in. 
 - This should pull up an xterm. You can also use -Y
 - To test if your X11 connection is working, type `xeyes`. A set of eyeballs should pop up on your screen. They will follow your mouse. If these don't appear, [look here](http://dyhr.com/2009/09/05/how-to-enable-x11-forwarding-with-ssh-on-mac-os-x-leopard/) for help. 
