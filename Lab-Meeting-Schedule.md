@@ -15,11 +15,9 @@ Future Directions
     - Presentation: Jane
     - Paper Discussion: Lisa
     - Paper Title: [Conesa et al 2016. A survey of best practices for RNA-seq data analysis. Genome Biol. 2016 Aug 26;17(1):181.](http://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
-    - Notes:
-
-Extra reading (relevant, but not to focus on for lab meeting discussion):
-
-[Levin et al. 2012 Comprehensive comparative analysis of strand-specific RNA sequencing methods. Nature Methods. doi:10.1038/nmeth.1491](http://www.nature.com/nmeth/journal/v7/n9/abs/nmeth.1491.html)
+    - Notes: 
+        - Extra reading (relevant, but not to focus on for lab meeting discussion):
+            - [Levin et al. 2012 Comprehensive comparative analysis of strand-specific RNA sequencing methods. Nature Methods. doi:10.1038/nmeth.1491](http://www.nature.com/nmeth/journal/v7/n9/abs/nmeth.1491.html)
 
 - 10/21/16
     - Presentation: Lisa 
