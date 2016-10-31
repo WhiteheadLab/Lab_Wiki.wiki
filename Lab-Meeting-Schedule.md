@@ -29,8 +29,7 @@ Future Directions
 - 11/4/16
     - Presentation: Jeff
     - Paper Discussion: Yunwei
-    - Paper Title:
-    - Paper Link: 
+    - Paper Title: [Wang et al. 2016](https://github.com/WhiteheadLab/Literature/blob/master/Marine%20Biology%202016%20Wang%20et%20al.pdf)
     - Notes:
 
 - 11/18/16
