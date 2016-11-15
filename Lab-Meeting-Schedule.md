@@ -35,7 +35,7 @@ Future Directions
 - 11/18/16
     - Presentation: Reid
     - Paper Discussion: Sara
-    - Paper Title: [Ross ea. 2016. Transgenerational responses of molluscs and echinoderms to changing ocean conditions(https://github.com/WhiteheadLab/Literature/blob/master/Ross%20ea%202016%20Transgenerational%20responses%20of%20molluscs%20and%20echinoderms%20to%20changing%20ocean%20conditions.pdf)
+    - Paper Title: [Ross ea. 2016. Transgenerational responses of molluscs and echinoderms to changing ocean conditions](https://github.com/WhiteheadLab/Literature/blob/master/Ross%20ea%202016%20Transgenerational%20responses%20of%20molluscs%20and%20echinoderms%20to%20changing%20ocean%20conditions.pdf)
     - Notes:
 
 - 12/2/16
