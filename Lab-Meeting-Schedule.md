@@ -41,8 +41,7 @@ Future Directions
 - 12/2/16
     - Presentation: Sara
     - Paper Discussion: Jane
-    - Paper Title:
-    - Paper Link: 
+    - Paper Title:[Time- and Oil-Dependent Transcriptomic and Physiological Responses to Deepwater Horizon Oil in Mahi-Mahi (Coryphaena hippurus) Embryos and Larvae](http://pubs.acs.org/doi/abs/10.1021/acs.est.6b02205)
     - Notes:
 
 ## Spring 2016
