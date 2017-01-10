@@ -1,3 +1,8 @@
+# Winter 2017
+
+TBD- will begin the week of Jan. 16 and be held every other week.
+
+
 # Fall 2016
 
 Meetings are every other Friday at 9am in Meyer 4206.
