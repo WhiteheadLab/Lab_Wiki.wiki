@@ -7,22 +7,22 @@ Every other Thursday, 9-11am, Meyer 4206
     - Paper Discussion:  
     - Paper Title:  
 
--2/2/2017  
+- 2/2/2017  
     - Presentation:  
     - Paper Discussion:  
     - Paper Title:  
 
--2/16/2017  
+- 2/16/2017  
     - Presentation:  
     - Paper Discussion:  
     - Paper Title:  
 
--3/2/2017  
+- 3/2/2017  
     - Presentation:  
     - Paper Discussion:  
     - Paper Title:  
 
--3/16/2017  
+- 3/16/2017  
     - Presentation:  
     - Paper Discussion:  
     - Paper Title:  
