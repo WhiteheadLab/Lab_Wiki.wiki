@@ -1,7 +1,31 @@
 # Winter 2017
 
-TBD- will begin the week of Jan. 16 and be held every other week.
+Every other Thursday, 9-11am, Meyer 4206
 
+- 1/19/2017
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+
+-2/2/2017
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+
+-2/16/2017
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+
+-3/2/2017
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
+
+-3/16/2017
+    - Presentation:
+    - Paper Discussion:
+    - Paper Title:
 
 # Fall 2016
 
