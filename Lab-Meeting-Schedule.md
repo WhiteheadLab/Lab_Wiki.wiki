@@ -3,7 +3,7 @@
 Every other Thursday, 9-11am, Meyer 4206
 
 - 1/19/2017  
-    - Presentation:  
+    - Presentation: Reid  
     - Paper Discussion:  
     - Paper Title:  
 
