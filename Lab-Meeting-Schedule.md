@@ -4,26 +4,26 @@ Every other Thursday, 9-11am, Meyer 4206
 
 - 1/19/2017  
     - Presentation: Reid  
-    - Paper Discussion:  
+    - Paper Discussion:  Jeff
     - Paper Title:  
 
 - 2/2/2017  
-    - Presentation:  
-    - Paper Discussion:  
+    - Presentation:  Tony?
+    - Paper Discussion: 
     - Paper Title:  
 
 - 2/16/2017  
-    - Presentation:  
+    - Presentation: Lisa  
     - Paper Discussion:  
     - Paper Title:  
 
 - 3/2/2017  
-    - Presentation:  
+    - Presentation: Jane
     - Paper Discussion:  
     - Paper Title:  
 
 - 3/16/2017  
-    - Presentation:  
+    - Presentation: Yunwei
     - Paper Discussion:  
     - Paper Title:  
 
