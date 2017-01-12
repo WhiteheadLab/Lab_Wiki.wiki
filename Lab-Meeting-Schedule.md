@@ -20,7 +20,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
     - Paper Title:  
 
 - 3/2/2017  
-    - Presentation: Jane
+    - Presentation: Serena
     - Paper Discussion: Tony 
     - Paper Title:  
 
