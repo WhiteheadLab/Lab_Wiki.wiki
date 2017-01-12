@@ -8,7 +8,7 @@ Every other Thursday, 9-11am, Meyer 4206
     - Paper Title:  
 
 - 2/2/2017  
-    - Presentation:  Tony?
+    - Presentation:  Tony
     - Paper Discussion: Reid
     - Paper Title:  
 
