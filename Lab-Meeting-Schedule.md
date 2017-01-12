@@ -2,6 +2,8 @@
 
 Every other Thursday, 9-11am, Meyer 4206
 
+Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it for "Paper Title"
+
 - 1/19/2017  
     - Presentation: Reid  
     - Paper Discussion:  Jeff
