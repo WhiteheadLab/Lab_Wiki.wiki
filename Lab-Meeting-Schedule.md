@@ -6,8 +6,8 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 
 - 1/19/2017  
     - Presentation: Reid  
-    - Paper Discussion:  Jeff
-    - Paper Title:  
+    - Paper Discussion: Lisa, Jane, Tony
+    - Paper Title: [Koonin 2016, Splendor and misery of adaptation, or the importance of neutral null for understanding evolution](https://github.com/WhiteheadLab/Literature/blob/master/Koonin_2016.pdf)
 
 - 2/2/2017  
     - Presentation:  Tony
