@@ -12,7 +12,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 - 2/2/2017  
     - Presentation:  Tony
     - Paper Discussion: Reid
-    - Paper Title:[Parsons et al., 2016. Foraging environment determines the genetic architecture and evolutionary potential of trophic morphology in cichlid ﬁshes](https://github.com/WhiteheadLab/Literature/blob/master/Parsons_et_al-2016-Molecular_Ecology.pdf)  
+    - Paper Title:[Belleghem et al. 2017. Complex modular architecture around a simple toolkit of wing pattern genes](https://github.com/WhiteheadLab/Literature/blob/master/Belleghem_et_al_2017.pdf)  
 
 - 2/16/2017  
     - Presentation: Lisa  
