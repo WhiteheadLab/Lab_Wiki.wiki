@@ -14,7 +14,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
     - Paper Discussion: Reid
     - Paper Title:[Belleghem et al. 2017. Complex modular architecture around a simple toolkit of wing pattern genes](https://github.com/WhiteheadLab/Literature/blob/master/Belleghem_et_al_2017.pdf)  
 
-- 2/16/2017  
+- 2/14/2017: NOTE: THIS IS TUESDAY, NOT THE NORMAL THURSDAY!  
     - Presentation: Lisa  
     - Paper Discussion: Sara 
     - Paper Title:  
