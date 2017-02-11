@@ -16,8 +16,8 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 
 - 2/14/2017: NOTE: THIS IS TUESDAY, NOT THE NORMAL THURSDAY!  
     - Presentation: Lisa  
-    - Paper Discussion: Sara 
-    - Paper Title:  
+    - Paper Discussion:  
+    - Paper Title: [Meier et al. 2017. Ancient hybridization fuels rapid cichlid fish adaptive radiations](https://github.com/WhiteheadLab/Literature/blob/master/Meier_et_al_2017.pdf)  
 
 - 3/2/2017  
     - Presentation: Serena
