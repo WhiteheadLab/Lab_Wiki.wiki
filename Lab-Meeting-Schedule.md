@@ -22,7 +22,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 - 3/2/2017  
     - Presentation: Serena
     - Paper Discussion: Tony 
-    - Paper Title:  
+    - Paper Title: [Sørhus et al., 2017 Novel adverse outcome pathways revealed by chemical genetics in a developing marine fish](https://elifesciences.org/content/6/e20707)
 
 - 3/16/2017  
     - Presentation: Yunwei
