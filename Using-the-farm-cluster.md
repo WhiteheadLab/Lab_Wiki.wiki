@@ -51,14 +51,15 @@ For the most basic backup, do the following:
 
 - log into farm
 - srun into a node with `srun -p high -t 24:00:00 --pty bash`
+- specify port with `-P 2022`
 
 run:  
 
-    scp FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/
+    scp -P 2022 FILENAME YOURKERBEROSNAME@spot.lawr.ucdavis.edu:/Whitehead/Group/COMPLETEPATH/
 
 example:  
 
-    scp CB-1_S2_L001_R1_001.fastq.gz rsbrenna@spot.lawr.ucdavis.edu:/Whitehead/Group/RAD_seq/Fundulus/AdmixtureMapping_2015/
+    scp -P 2022 CB-1_S2_L001_R1_001.fastq.gz rsbrenna@spot.lawr.ucdavis.edu:/Whitehead/Group/RAD_seq/Fundulus/AdmixtureMapping_2015/
 
 - you will be asked for your kerberos password
 
@@ -75,6 +76,14 @@ with 20g of memory:
 To run R:
 
 - ```srun -p high -t 24:00:00 --mem=20000 --pty R```
+
+### Use Cyberduck (or Filezilla) to graphically interact with files on farm, download to desktop
+
+Download: https://cyberduck.io/?l=en
+
+Setup ftp transfer:
+
+![](cyberduck_farm_login.png)
 
 ### Pipe R graphics back to your screen
 
