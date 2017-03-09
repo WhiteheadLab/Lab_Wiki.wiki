@@ -83,7 +83,7 @@ Download: https://cyberduck.io/?l=en
 
 Setup ftp transfer:
 
-![](../../cyberduck_farm_login.png)
+![](https://github.com/WhiteheadLab/Lab_Wiki/blob/master/cyberduck_farm_login.png)
 
 ### Pipe R graphics back to your screen
 
