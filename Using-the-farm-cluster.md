@@ -77,7 +77,7 @@ To run R:
 
 - ```srun -p high -t 24:00:00 --mem=20000 --pty R```
 
-### Use Cyberduck (or Filezilla) to graphically interact with files on farm, download to desktop
+### Use Cyberduck to graphically interact with files on farm, download to desktop
 
 Download: https://cyberduck.io/?l=en
 
