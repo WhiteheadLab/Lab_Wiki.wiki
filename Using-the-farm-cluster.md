@@ -77,13 +77,17 @@ To run R:
 
 - ```srun -p high -t 24:00:00 --mem=20000 --pty R```
 
-### Use Cyberduck to graphically interact with files on farm, download to desktop
+### Use Cyberduck to graphically interact with files on farm, download files to your desktop
 
 Download: https://cyberduck.io/?l=en
 
 Setup ftp transfer:
 
 ![](https://github.com/WhiteheadLab/Lab_Wiki/blob/master/cyberduck_farm_login.png)
+
+This will point to your home directory. Then, you can browse and click into directories where your files are located.
+
+![](https://github.com/WhiteheadLab/Lab_Wiki/blob/master/farm_home.png)
 
 ### Pipe R graphics back to your screen
 
