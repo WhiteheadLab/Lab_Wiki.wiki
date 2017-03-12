@@ -27,7 +27,8 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 - 3/16/2017  
     - Presentation: Yunwei
     - Paper Discussion: Jane 
-    - Paper Title:  
+    - Paper Title:  [Impacts of Neanderthal-Introgressed Sequences on
+the Landscape of Human Gene Expression](http://www.cell.com/cell/pdf/S0092-8674(17)30128-9.pdf)
 
 # Fall 2016
 
