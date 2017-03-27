@@ -1,3 +1,12 @@
+# Spring 2017
+
+Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it for "Paper Title"
+
+- Meeting 1
+    - Paper Discussion: Jane
+    - Paper Title: [Impacts of Neanderthal-Introgressed Sequences on
+the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literature/blob/master/Cell_RM_et_al_2017.pdf)
+
 # Winter 2017
 
 Every other Thursday, 9-11am, Meyer 4206
