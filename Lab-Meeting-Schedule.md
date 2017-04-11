@@ -12,17 +12,17 @@ the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literatu
 
 - 5/4/17
     - Presentation: Sara
-    - Paper Discussion:
+    - Paper Discussion: Reid
     - Paper Title:
 
 - 5/18/17
-    - Presentation: 
-    - Paper Discussion: 
+    - Presentation: Jane
+    - Paper Discussion: Sara
     - Paper Title: 
 
 - 6/1/17
-    - Presentation:
-    - Paper Discussion:
+    - Presentation: Reid
+    - Paper Discussion: Jeff
     - Paper Title:
 
 
