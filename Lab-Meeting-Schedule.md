@@ -5,13 +5,13 @@ Every other Thursday, 11am-1pm, Meyer 4206
 Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it for "Paper Title"
 
 - 4/20/17
-    - Presentation: Jeff
+    - Presentation: Sara
     - Paper Discussion: Jane
     - Paper Title: [Impacts of Neanderthal-Introgressed Sequences on
 the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literature/blob/master/Cell_RM_et_al_2017.pdf)
 
 - 5/4/17
-    - Presentation: Sara
+    - Presentation: Jeff
     - Paper Discussion: Reid
     - Paper Title:
 
