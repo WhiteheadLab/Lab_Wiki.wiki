@@ -11,7 +11,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literature/blob/master/Cell_RM_et_al_2017.pdf)
 
 - 5/4/17
-    - Presentation: Jeff
+    - Presentation: Lisa
     - Paper Discussion: Reid
     - Paper Title:
 
