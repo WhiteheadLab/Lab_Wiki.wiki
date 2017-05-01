@@ -13,7 +13,8 @@ the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literatu
 - 5/4/17
     - Presentation: Lisa
     - Paper Discussion: Reid
-    - Paper Title:
+    - Paper Title: [Contentious relationships in phylogenomic studies can be driven by a handful of genes](https://github.com/WhiteheadLab/Literature/blob/master/2017_Shen_etal_NEE.pdf)
+        - See also [blog post](https://natureecoevocommunity.nature.com/users/25228-antonis-rokas/posts/16057-why-are-some-evolutionary-relationships-so-controversial)
 
 - 5/18/17
     - Presentation: Jeff
