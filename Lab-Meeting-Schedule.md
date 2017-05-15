@@ -24,8 +24,8 @@ the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literatu
 
 - 6/1/17
     - Presentation: Reid
-    - Presentation II: Jane
-    - Paper Title:N/A
+    - Paper discussion: Jane
+    - Paper Title: [Transgenerational transmission of environmental information in C. elegans]
 
 
 
