@@ -19,7 +19,8 @@ the Landscape of Human Gene Expression](https://github.com/WhiteheadLab/Literatu
 - 5/18/17
     - Presentation: Jeff
     - Paper Discussion: Sara
-    - Paper Title: 
+    - Paper Title: The crown-of-thorns starfish genome as a guide for biocontrol of this coral reef pest
+https://github.com/WhiteheadLab/Literature/blob/master/%20Hall%20ea%202016%20The%20crown-of-thorns%20starfish%20genome%20as%20a%20guide%20for%20biocontrol%20of%20this%20coral%20reef%20pest.pdf
 
 - 6/1/17
     - Presentation: Reid
