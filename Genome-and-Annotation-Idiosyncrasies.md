@@ -18,10 +18,10 @@
         - [Refseq version] 
  (ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/826/765/GCF_000826765.1_Fundulus_heteroclitus-3.0.2)
         - [Genbank version](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/826/765/GCA_000826765.1_Fundulus_heteroclitus-3.0.2)
-        iii. Note that these two versions use different scaffold names. refseq begins NW_ while genbank is ???
-        iv. [Look here](https://www.ncbi.nlm.nih.gov/books/NBK50679/#RefSeqFAQ.what_is_the_difference_between_1) for an explanation of the difference between the two versions.
-        v. Use the Refseq version, it has a good NCBI derived annotation
-    c. We have also converted our annotation to work with the refseq and genbank genomes. 
-        i. [Link to gff files](https://whiteheadresearch.wordpress.com/protocols/)
+        -  Note that these two versions use different scaffold names. refseq begins NW_ while genbank is ???
+        - [Look here](https://www.ncbi.nlm.nih.gov/books/NBK50679/#RefSeqFAQ.what_is_the_difference_between_1) for an explanation of the difference between the two versions.
+        - Use the Refseq version, it has a good NCBI derived annotation
+    3. We have also converted our annotation to work with the refseq and genbank genomes. 
+        - [Link to gff files](https://whiteheadresearch.wordpress.com/protocols/)
 
 2. Not that in fasta files scaffolds are **not** sorted by size. 
