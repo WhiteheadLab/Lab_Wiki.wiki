@@ -13,14 +13,14 @@
     1. Original assembly with the [genome release paper](https://doi.org/10.1093/gbe/evx023).  
         -  fasta: killifish20130322asm.fa  
         - this is what Noah used for the [Science pollution adaptation paper](http://dx.doi.org/10.1126/science.aah4993)  
-        - This assembly differs from the NCBI assembly, as of May 2017, in NCBI scaffold names relaive to our scaffold names. NCBI deleted scaffold 6427, so everything beyond this scaffold is off by one. Talk to Andrew about the conversion table. Will be posted here at some point  
+        - This assembly differs from the NCBI assembly, as of May 2017, in NCBI scaffold names relative to our scaffold names. NCBI deleted scaffold 6427, so everything beyond this scaffold is off by one. Talk to Andrew about the conversion table. Will be posted here at some point  
     2. NCBI assemblies  
         - [Refseq version](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/826/765/GCF_000826765.1_Fundulus_heteroclitus-3.0.2)
         - [Genbank version](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/826/765/GCA_000826765.1_Fundulus_heteroclitus-3.0.2)
-        -  Note that these two versions use different scaffold names. refseq begins NW_ while genbank is ???
+        -  Note that these two versions use different scaffold names. refseq begins NW_## while genbank is KN##
         - [Look here](https://www.ncbi.nlm.nih.gov/books/NBK50679/#RefSeqFAQ.what_is_the_difference_between_1) for an explanation of the difference between the two versions.
         - Use the Refseq version, it has a good NCBI derived annotation
     3. We have also converted our annotation to work with the refseq and genbank genomes. 
         - [Link to gff files](https://whiteheadresearch.wordpress.com/protocols/)
 
-2. Not that in fasta files scaffolds are **not** sorted by size. 
+2. Note that in fasta files scaffolds are **not** sorted by size. 
