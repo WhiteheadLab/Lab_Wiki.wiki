@@ -5,7 +5,7 @@ This page serves serve as a common location for:
 * [wet lab protocols](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Wet-Lab-Protocols)
 * scripts related to projects
 * [Lab meeting information](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Lab-Meeting-Schedule)
-* Fish Lab info
+* [Fish Lab info](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Fish-Lab)
 * miscellaneous other lab info 
 
 We do our computation on the Farm cluster at the UC Davis College of Agricultural and Environmental Sciences. Find information on using it [here](https://github.com/RILAB/lab-docs/wiki/Using-Farm) and [here](https://wiki.cse.ucdavis.edu/support:systems:farm). 
