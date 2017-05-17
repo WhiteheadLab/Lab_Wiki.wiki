@@ -15,7 +15,7 @@
         - this is what Noah used for the [Science pollution adaptation paper](http://dx.doi.org/10.1126/science.aah4993)  
         - This assembly differs from the NCBI assembly, as of May 2017, in NCBI scaffold names relaive to our scaffold names. NCBI deleted scaffold 6427, so everything beyond this scaffold is off by one. Talk to Andrew about the conversion table. Will be posted here at some point  
     2. NCBI assemblies  
-        - [Refseq version] 
+        - [Refseq version]
  (ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/826/765/GCF_000826765.1_Fundulus_heteroclitus-3.0.2)
         - [Genbank version](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/826/765/GCA_000826765.1_Fundulus_heteroclitus-3.0.2)
         -  Note that these two versions use different scaffold names. refseq begins NW_ while genbank is ???
