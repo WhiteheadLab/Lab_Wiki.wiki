@@ -98,3 +98,8 @@ use `ssh -X` to log in.
     - this will open an x term through a node
 - Then run R from whatever directory you want. Graphics should be piped back to your machine.
 
+## creating a pipeline from your scripts
+
+- A useful resource from NIH
+    - https://hpc.nih.gov/docs/job_dependencies.html
+    - explains how to have jobs wait on the completion of other jobs, etc. This is convenient for your life- you can submit a bunch of jobs at once that will run sequentially. Ideally, you'd compile your scripts using something like this for publication
