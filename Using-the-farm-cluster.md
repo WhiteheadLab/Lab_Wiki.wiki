@@ -1,6 +1,6 @@
 We do our computation on the Farm cluster at the UC Davis College of Agricultural and Environmental Sciences. 
 
-For a general overview of using this cluster see the [Ross-Ibarra wiki page](https://github.com/RILAB/lab-docs/wiki/Using-Farm). 
+For a general overview of using this cluster see the [Ross-Ibarra wiki page](https://github.com/RILAB/lab-docs/wiki/Farm-Usage). 
 
 For a technical overview (hardware, etc.), look [here](https://wiki.cse.ucdavis.edu/support:systems:farm).
 
