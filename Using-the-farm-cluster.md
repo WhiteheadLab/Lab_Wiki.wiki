@@ -89,6 +89,58 @@ This will point to your home directory. Then, you can browse and click into dire
 
 ![](https://github.com/WhiteheadLab/Lab_Wiki/blob/master/farm_home.png)
 
+# Writing scripts and submitting jobs to the [SLURM](https://slurm.schedmd.com/quickstart.html) workload management system
+
+Submit scripts as slurm jobs so that they will run while you can walk away from the computer. To get coffee! Or whatever. The scrolling output you would normally see on the screen will be automatically saved to slurm output files for you to review later.
+
+With nano (or your editor of choice), make a new file `count_reads.sh` and use this as a template script. 
+
+```
+#!/bin/bash
+#SBATCH -D /home/ljcohen/adv-unix-workshop/data/MiSeq/farm/
+#SBATCH -J insert_descriptive_job_name_here
+#SBATCH -t 2:00:00
+#SBATCH -N 1
+#SBATCH -n 1
+#SBATCH -p high
+#SBATCH -c 4
+#SBATCH --mem=16000
+
+# load modules 
+module load bio/1.0
+
+# change directory to where the files are
+cd ../
+
+# counts the number of reads in each file
+for i in *.fq
+do
+  echo $i
+  grep -c "^@M00967" $i
+  fastqc $i
+done
+```
+
+This script tells the slurm management system to request 16 GB RAM on 1 node with 4 processors for 2 hrs at high priority.
+
+To run this script, submit it to slurm with this command:
+
+```
+sbatch count_reads.sh
+```
+
+A confirmation message like this should appear, telling you that the job was submitted: 
+
+```
+Submitted batch job 10670199
+```
+
+More info on farm:
+https://github.com/ngs-docs/2016-adv-begin-shell-genomics/blob/master/ucd-farm-intro.md
+
+Advanced shell lesson:
+https://github.com/ngs-docs/2016-adv-begin-shell-genomics
+
 ### Pipe R graphics back to your screen
 
 use `ssh -X` to log in. 
