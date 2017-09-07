@@ -6,7 +6,7 @@ For a technical overview (hardware, etc.), look [here](https://wiki.cse.ucdavis.
 
 ## Setting up your account on the farm cluster for the first time
 
-- Follow RIBLAB instructions: https://github.com/RILAB/lab-docs/wiki/Setting-Up-Your-Farm-Account
+- Follow RIBLAB instructions: https://github.com/RILAB/lab-docs/wiki/Farm-Account-Set-Up
 - Go to the terminal and type `ssh-keygen`
 - Just press `Enter` when prompted for 'file in which to save the key' or 'passphrase'. You do not need to change any of this information.
 - When finished, the `id_rsa.pub` file should be located in the `~/.ssh` directory. Confirm this by typing this:
