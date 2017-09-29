@@ -9,5 +9,4 @@ This page serves serve as a common location for:
   * [-80 C Freezer Inventory](https://github.com/WhiteheadLab/lab_organization/blob/master/Freezer_inventory_80C.csv)
 * scripts related to projects
 * Andrew Whitehead's [archive of job application materials and promotion package materials](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Andrew-Whitehead's-archive-of-job-application-and-promotion-application-materials)
-* miscellaneous other lab info 
-
+* [Fundulus heteroclitus Genome and Annotation Idiosyncrasies](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Genome-and-Annotation-Idiosyncrasies)
