@@ -2,7 +2,7 @@ Welcome to the Whitehead Lab Wiki page!
 
 This page serves serve as a common location for:
 
-Lab Protocols:
+## Lab Protocols:
 * [Wet lab protocols](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Wet-Lab-Protocols)
 * [Fish Lab info](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Fish-Lab)
 * [-80 C Freezer Inventory](https://github.com/WhiteheadLab/lab_organization/blob/master/Freezer_inventory_80C.csv)
