@@ -1,14 +1,13 @@
 Welcome to the Whitehead Lab Wiki page! 
 
 This page serves serve as a common location for:
-* [Tips for using the farm cluster](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Using-the-farm-cluster)
+* [Tips for using the farm cluster](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Using-the-farm-cluster). We do our computation on the Farm cluster at the UC Davis College of Agricultural and Environmental Sciences. Find information on using it [here](https://github.com/RILAB/lab-docs/wiki/Using-Farm) and [here](https://wiki.cse.ucdavis.edu/support:systems:farm). 
 * [wet lab protocols](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Wet-Lab-Protocols)
-* scripts related to projects
-* [Lab meeting information](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Lab-Meeting-Schedule)
 * [Fish Lab info](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Fish-Lab)
+* [Lab meeting information](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Lab-Meeting-Schedule)
 * Lab organization
   * [-80 C Freezer Inventory](https://github.com/WhiteheadLab/lab_organization/blob/master/Freezer_inventory_80C.csv)
+* scripts related to projects
 * Andrew Whitehead's [archive of job application materials and promotion package materials](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Andrew-Whitehead's-archive-of-job-application-and-promotion-application-materials)
 * miscellaneous other lab info 
 
-We do our computation on the Farm cluster at the UC Davis College of Agricultural and Environmental Sciences. Find information on using it [here](https://github.com/RILAB/lab-docs/wiki/Using-Farm) and [here](https://wiki.cse.ucdavis.edu/support:systems:farm). 
