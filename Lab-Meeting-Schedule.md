@@ -18,7 +18,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Paper discussion:
 
 - 11/9/17: 
-     - Presentation:
+     - Presentation: Elias
 
 - 11/16/17:
      - Paper discussion:
