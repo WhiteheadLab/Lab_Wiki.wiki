@@ -1,4 +1,4 @@
-#Fall 2017
+# Fall 2017
 
 Every Thursday, 2pm-3pm, Meyer 4206
 
