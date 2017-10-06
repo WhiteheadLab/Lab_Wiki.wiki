@@ -1,3 +1,41 @@
+#Fall 2017
+
+Every Thursday, 2pm-3pm, Meyer 4206
+
+Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it for "Paper Title"
+
+- 10/12/17
+     - Lab Safety: Jen
+     - Presentation: Picasso + summer updates from the lab
+
+- 10/19/17:
+     - Paper discussion: 
+
+- 10/26/17: 
+     - Presentation: Jane
+
+- 11/2/17:
+     - Paper discussion:
+
+- 11/9/17: 
+     - Presentation:
+
+- 11/16/17:
+     - Paper discussion:
+
+- 11/23/17: Thanksgiving Day
+
+- 11/30/17: 
+     - Presentation: 
+
+- 12/7/17: 
+     - Paper discussion:
+
+- 12/14/17: 
+     - Presentation: 
+
+- 12/21/17: ? 
+
 # Spring 2017
 
 Every other Thursday, 11am-1pm, Meyer 4206
