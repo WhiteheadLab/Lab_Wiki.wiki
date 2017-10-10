@@ -9,7 +9,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Presentation: Picasso + summer updates from the lab
 
 - 10/19/17:
-     - Paper discussion: 
+     - Paper discussion: Jeff
 
 - 10/26/17: 
      - Presentation: Jane
@@ -26,7 +26,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
 - 11/23/17: Thanksgiving Day
 
 - 11/30/17: 
-     - Presentation: 
+     - Presentation: Jeff
 
 - 12/7/17: 
      - Paper discussion: Sara
