@@ -12,7 +12,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Paper discussion: Jeff
 
 - 10/26/17: 
-     - Presentation: Jane
+     - Presentation: Tony
 
 - 11/2/17:
      - WSN Practice Talk: Sara
@@ -32,7 +32,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Paper discussion: Sara
 
 - 12/14/17: 
-     - Presentation: 
+     - Presentation: Jane
 
 - 12/21/17: ? 
 
