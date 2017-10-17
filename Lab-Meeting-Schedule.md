@@ -9,7 +9,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Presentation: Picasso + summer updates from the lab
 
 - 10/19/17:
-     - Paper discussion: Jeff [Poison Dart Frog Evolution(https://github.com/WhiteheadLab/Literature/blob/master/frogs.pdf)
+     - Paper discussion: Jeff [Poison Dart Frog Evolution](https://github.com/WhiteheadLab/Literature/blob/master/frogs.pdf)
 
 - 10/26/17: 
      - Presentation: Tony
