@@ -21,7 +21,7 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Presentation: Elias
 
 - 11/16/17:
-     - Paper discussion:
+     - Paper discussion:Serena 
 
 - 11/23/17: Thanksgiving Day
 
