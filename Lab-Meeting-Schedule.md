@@ -21,7 +21,8 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Presentation: Elias
 
 - 11/16/17:
-     - Paper discussion:Serena 
+     - Paper discussion:Serena [Decoupled maternal and zygotic effects]
+(https://github.com/WhiteheadLab/Literature/blob/master/ZakasPrePrint_ForwardGenetics.pdf)
 
 - 11/23/17: Thanksgiving Day
 
