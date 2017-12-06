@@ -29,7 +29,8 @@ Place pdf of papers in https://github.com/WhiteheadLab/Literature and link to it
      - Presentation: Jeff
 
 - 12/7/17: 
-     - Paper discussion: Sara
+     - Paper discussion: Sara (Plastic responses of bryozoans to ocean acidification
+(https://github.com/WhiteheadLab/Literature/blob/master/Swezey%20ea%202017%20Plastic%20responses%20of%20bryozoans%20to%20ocean%20acidification.pdf)
 
 - 12/14/17: 
      - Presentation: Jane
