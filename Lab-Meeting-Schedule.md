@@ -1,3 +1,21 @@
+# Winter 2018?!
+Tentatively, lets plan on lab meeting for Tuesdays at 11-12pm. If this for sure doesn't work, contact me.
+
+- 1/9/18
+   - Presentation: Jane 
+- 1/16/18
+   - Paper:
+- 1/23/18
+   - Presentation:
+- 1/30/18
+   - Paper:
+- 2/6/18
+   - Presentation:
+- 2/13/18
+   - Paper
+- 2/20/18
+   - Presentation
+
 # Fall 2017
 
 Every Thursday, 2pm-3pm, Meyer 4206
