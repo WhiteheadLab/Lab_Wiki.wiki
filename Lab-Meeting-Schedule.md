@@ -4,7 +4,7 @@ Wednesday at 12pm.
 - 1/10/18
    - Presentation: Jane 
 - 1/117/18
-   - Paper:
+   - Paper: Jeff TBA
 - 1/24/18
    - Presentation:
 - 1/31/18
