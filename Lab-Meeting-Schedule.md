@@ -1,19 +1,19 @@
-# Winter 2018?!
-Tentatively, lets plan on lab meeting for Tuesdays at 11-12pm. If this for sure doesn't work, contact me.
+# Winter 2018
+Wednesday at 12pm. 
 
-- 1/9/18
+- 1/10/18
    - Presentation: Jane 
-- 1/16/18
+- 1/117/18
    - Paper:
-- 1/23/18
+- 1/24/18
    - Presentation:
-- 1/30/18
+- 1/31/18
    - Paper:
-- 2/6/18
+- 2/7/18
    - Presentation:
-- 2/13/18
+- 2/14/18
    - Paper
-- 2/20/18
+- 2/21/18
    - Presentation
 
 # Fall 2017
