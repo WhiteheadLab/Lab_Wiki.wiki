@@ -10,7 +10,7 @@ Wednesday at 12pm.
 - 1/31/18
    - Paper:
 - 2/7/18
-   - Presentation:
+   - Presentation: Sara
 - 2/14/18
    - Paper
 - 2/21/18
