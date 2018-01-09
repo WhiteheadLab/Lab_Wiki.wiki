@@ -6,7 +6,7 @@ Wednesday at 12pm.
 - 1/117/18
    - Paper: Jeff TBA
 - 1/24/18
-   - Presentation:
+   - Presentation: Lisa
 - 1/31/18
    - Paper:
 - 2/7/18
