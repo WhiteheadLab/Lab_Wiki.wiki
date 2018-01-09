@@ -12,7 +12,7 @@ Wednesday at 12pm.
 - 2/7/18
    - Presentation: Sara
 - 2/14/18
-   - Paper
+   - Paper: Tony TBA
 - 2/21/18
    - Presentation
 
