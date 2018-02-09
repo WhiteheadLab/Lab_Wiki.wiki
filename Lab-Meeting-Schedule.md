@@ -12,7 +12,7 @@ Wednesday at 12pm.
 - 2/7/18
    - Presentation: Sara
 - 2/14/18
-   - Paper: Tony TBD
+   - Paper: Tony [Coregulation of tandem duplicate genes slows evolution of subfunctionalization in mammals](https://github.com/WhiteheadLab/Literature/blob/master/Lan_2016_Coregulation%20of%20tandem%20duplicate%20genes%20slows%20evolution%20of%20subfunctionalization%20in%20mammals.pdf)
 - 2/21/18
    - Presentation
 
