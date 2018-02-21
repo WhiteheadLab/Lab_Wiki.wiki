@@ -2,13 +2,13 @@
 Wednesday at 12pm. 
 
 - 1/10/18
-   - Presentation: Jane 
+   - Presentation: 
 - 1/117/18
    - Paper/presentation: Jeff [KF PCB Adaptation](https://github.com/WhiteheadLab/Literature/blob/master/Nacci_et_al-2016-Molecular_Ecology%20(1).pdf)
 - 1/24/18
    - Presentation: (lab cleanup?)
 - 1/31/18
-   - Paper: (Jane presented)
+   - Paper: (Jane presented?)
 - 2/7/18
    - Presentation: Sara
 - 2/14/18
