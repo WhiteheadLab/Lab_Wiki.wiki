@@ -4,17 +4,17 @@ Wednesday at 12pm.
 - 1/10/18
    - Presentation: Jane 
 - 1/117/18
-   - Paper: Jeff [KF PCB Adaptation](https://github.com/WhiteheadLab/Literature/blob/master/Nacci_et_al-2016-Molecular_Ecology%20(1).pdf)
+   - Paper/presentation: Jeff [KF PCB Adaptation](https://github.com/WhiteheadLab/Literature/blob/master/Nacci_et_al-2016-Molecular_Ecology%20(1).pdf)
 - 1/24/18
-   - Presentation: Lisa
+   - Presentation: (lab cleanup?)
 - 1/31/18
-   - Paper:
+   - Paper: (Jane presented)
 - 2/7/18
    - Presentation: Sara
 - 2/14/18
    - Paper: Tony [Coregulation of tandem duplicate genes slows evolution of subfunctionalization in mammals](https://github.com/WhiteheadLab/Literature/blob/master/Lan_2016_Coregulation%20of%20tandem%20duplicate%20genes%20slows%20evolution%20of%20subfunctionalization%20in%20mammals.pdf)
 - 2/21/18
-   - Presentation
+   - Presentation (Fish room cleanup)
 - 3/14/18
    - Elias Presentation (CPB practice)
 
