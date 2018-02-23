@@ -14,10 +14,9 @@ Wednesday at 12pm.
 - 2/14/18
    - Paper: Tony [Coregulation of tandem duplicate genes slows evolution of subfunctionalization in mammals](https://github.com/WhiteheadLab/Literature/blob/master/Lan_2016_Coregulation%20of%20tandem%20duplicate%20genes%20slows%20evolution%20of%20subfunctionalization%20in%20mammals.pdf)
 - 2/21/18
-   - Presentation (Fish room cleanup)
-
--2/28/18
-   - Paper discussion Whitehead et al 2017[review](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract).
+   - Presentation (Fish cleanup)
+- 2/28/18
+   - Paper discussion Whitehead et al 2017 [review](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract).
 - 3/14/18
    - Elias Presentation (CPB practice)
 
