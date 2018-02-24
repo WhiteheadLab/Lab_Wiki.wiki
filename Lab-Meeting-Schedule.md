@@ -17,6 +17,9 @@ Wednesday at 12pm.
    - Presentation (Fish cleanup)
 - 2/28/18
    - Paper discussion Whitehead et al 2017 [review](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract).
+- 3/7/18
+   - Sign up for presentation
+
 - 3/14/18
    - Elias Presentation (CPB practice)
 
