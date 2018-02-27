@@ -1,5 +1,5 @@
 # Spring 2018
-- Date - Lisa Presentation
+- Date to come
 
 # Winter 2018
 Wednesday at 12pm. 
@@ -22,9 +22,10 @@ Wednesday at 12pm.
    - Paper discussion Whitehead et al 2017 [review](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract).
 - 3/7/18
    - Jeff Paper and Discussion [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4004346/)
-
 - 3/14/18
    - Elias Presentation (CPB practice)
+-3/21/18
+   - Lisa Presentation 
 
 # Fall 2017
 
