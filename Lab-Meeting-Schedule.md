@@ -18,7 +18,7 @@ Wednesday at 12pm.
 - 2/28/18
    - Paper discussion Whitehead et al 2017 [review](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract).
 - 3/7/18
-   - Sign up for presentation
+   - Paper [here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4004346/)
 
 - 3/14/18
    - Elias Presentation (CPB practice)
