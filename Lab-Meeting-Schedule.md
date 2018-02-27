@@ -1,5 +1,5 @@
 # Spring 2018
-- Date to come
+- Week of 4/2/18
 
 # Winter 2018
 Wednesday at 12pm. 
