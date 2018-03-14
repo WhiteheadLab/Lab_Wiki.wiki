@@ -1,13 +1,13 @@
 # Spring 2018
 Tuesdays @ 12pm
-- Week of 4/3/18 - First week of Quarter  
-- Week of 4/10/18 -
-- Week of 4/17/18 -
-- Week of 4/24/18 -
-- Week of 5/1/18 -
-- Week of 5/8/18 - Jeff Practice Talk
-- Week of 5/15/18 -
-- Week of 5/22/18 -
+- 4/3/18 - First week of Quarter  
+- 4/10/18 -
+- 4/17/18 -
+- 4/24/18 -
+- 5/1/18 -
+- 5/8/18 - Jeff Practice Talk for GSA
+- 5/15/18 -
+- 5/22/18 -
 
 # Winter 2018
 Wednesday at 12pm. 
