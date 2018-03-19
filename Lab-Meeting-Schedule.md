@@ -6,7 +6,7 @@ Tuesdays @ 12pm
 - 4/24/18 -
 - 5/1/18 -
 - 5/8/18 - Jeff Practice Talk for GSA
-- 5/15/18 -
+- 5/15/18 - Sara Data Presentation
 - 5/22/18 - Tony Data Presentation
 
 # Winter 2018
