@@ -1,10 +1,10 @@
 # Spring 2018
 Tuesdays @ 12pm
 - 4/3/18 - First week of Quarter  
-- 4/10/18 -
-- 4/17/18 -
-- 4/24/18 -
-- 5/1/18 -
+- 4/10/18 - Jane
+- 4/17/18 - Elias 
+- 4/24/18 - Tony
+- 5/1/18 - Lisa
 - 5/8/18 - Jeff Practice Talk for GSA
 - 5/15/18 - Sara Data Presentation
 - 5/22/18 - Tony Data Presentation
