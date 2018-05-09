@@ -10,7 +10,7 @@ This page serves serve as a common location for:
 ## Computing:
 * [Tips for using the farm cluster](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Using-the-farm-cluster). We do our computation on the Farm cluster at the UC Davis College of Agricultural and Environmental Sciences. Find information on using it [here](https://github.com/RILAB/lab-docs/wiki/Farm-Usage) and [here](https://wiki.cse.ucdavis.edu/support:systems:farm). 
 * [Fundulus heteroclitus Genome and Annotation Idiosyncrasies](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Genome-and-Annotation-Idiosyncrasies)
-* Project scripts
+* [Bioinformatics learning resources](https://github.com/WhiteheadLab/Lab_Wiki/blob/master/bioinformatics_programming.md)
 
 ## Lab Meeting
 * [Lab meeting information](https://github.com/WhiteheadLab/Lab_Wiki/wiki/Lab-Meeting-Schedule)
