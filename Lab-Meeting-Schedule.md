@@ -8,7 +8,7 @@ Tuesdays @ 12pm
 - 5/8/18 - Jeff Practice Talk for GSA
 - 5/15/18 - Sara Data Presentation
 - 5/22/18 - Jane [The genetic architecture of target-site resistance to pyrethroid insecticides in the African malaria 
-            vectors Anopheles gambiae and Anopheles coluzzii] (https://www.biorxiv.org/content/early/2018/05/16/323980?%3Fcollection=)
+            vectors Anopheles gambiae and Anopheles coluzzii](https://www.biorxiv.org/content/early/2018/05/16/323980?%3Fcollection=)
 - 5/29/18 - Jane
 - 6/5/18 - Jeff
 
