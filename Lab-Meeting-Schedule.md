@@ -10,7 +10,7 @@ Tuesdays @ 12pm
 - 5/22/18 - Jane [The genetic architecture of target-site resistance to pyrethroid insecticides in the African malaria 
             vectors Anopheles gambiae and Anopheles coluzzii](https://www.biorxiv.org/content/early/2018/05/16/323980?%3Fcollection=)
 - 5/29/18 - Jane
-- 6/5/18 - Jeff
+- 6/5/18 - Jeff [paper](http://www.genetics.org/content/genetics/early/2018/05/24/genetics.117.300610.full.pdf)
 
 # Winter 2018
 Wednesday at 12pm. 
