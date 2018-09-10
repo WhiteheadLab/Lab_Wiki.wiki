@@ -1,7 +1,7 @@
 # Fall 2018
 Fridays @ 11am 
 
-- 9/28/18: Sara (Talk-Discussion)
+- 9/28/18: Sara (White Abalone Talk-Red Abalone Discussion)
 - 10/5/18:
 - 10/12/18:
 - 10/19/18: 
