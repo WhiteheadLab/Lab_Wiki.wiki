@@ -1,3 +1,19 @@
+# Fall 2018
+Fridays @ 11am 
+
+- 9/28/18: First week of quarter
+- 10/5/18:
+- 10/12/18:
+- 10/19/18:
+- 10/26/18:
+- 11/2/18:
+- 11/9/18:
+- 11/16/18:
+- 11/23/18: Thanksgiving, no lab meeting
+- 11/30/18:
+- 12/7/18:
+- 12/14/18:
+
 # Spring 2018
 Tuesdays @ 12pm
 - 4/3/18 - First week of Quarter  
