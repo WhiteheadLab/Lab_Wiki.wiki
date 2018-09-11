@@ -20,11 +20,10 @@ Tuesdays @ 12pm
 - 4/10/18 - Jane
 - 4/17/18 - Elias [scRNA-seq on mouse brain](http://science.sciencemag.org/content/360/6385/176/tab-pdf)
 - 4/24/18 - Tony [Physiological and Genetic Adaptations to Diving in Sea Nomads](http://www.cell.com/cell/pdf/S0092-8674(18)30386-6.pdf)
-- 5/1/18 - Lisa
+- 5/1/18 - Lisa [F. heteroclitus genome stats](https://github.com/ljcohen/Fundulus_heteroclitus_genome_stats)
 - 5/8/18 - Jeff Practice Talk for GSA
 - 5/15/18 - Sara Data Presentation
-- 5/22/18 - Jane [The genetic architecture of target-site resistance to pyrethroid insecticides in the African malaria 
-            vectors Anopheles gambiae and Anopheles coluzzii](https://www.biorxiv.org/content/early/2018/05/16/323980?%3Fcollection=)
+- 5/22/18 - Jane [The genetic architecture of target-site resistance to pyrethroid insecticides in the African malaria vectors Anopheles gambiae and Anopheles coluzzii](https://www.biorxiv.org/content/early/2018/05/16/323980?%3Fcollection=)
 - 5/29/18 - Jane
 - 6/5/18 - Jeff [paper](http://www.genetics.org/content/genetics/early/2018/05/24/genetics.117.300610.full.pdf)
 
