@@ -2,7 +2,7 @@
 Fridays @ 11am 
 
 - 9/28/18: Sara (White Abalone Talk-Red Abalone Discussion)
-- 10/5/18:
+- 10/5/18: Lisa (Talk)
 - 10/12/18: Tony JC (TBA)
 - 10/19/18: 
 - 10/26/18: Elias (Talk)
