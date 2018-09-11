@@ -4,10 +4,10 @@ Fridays @ 11am
 - 9/28/18: Sara (White Abalone Talk-Red Abalone Discussion)
 - 10/5/18: Lisa (Talk)
 - 10/12/18: Tony JC (TBA)
-- 10/19/18: 
+- 10/19/18: Nicole
 - 10/26/18: Elias (Talk)
 - 11/2/18:
-- 11/9/18:
+- 11/9/18: Matt
 - 11/16/18: Tony (Talk)
 - 11/23/18: Thanksgiving, no lab meeting
 - 11/30/18: 
