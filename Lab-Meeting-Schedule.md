@@ -11,7 +11,7 @@ Fridays @ 11am
 - 11/16/18: Tony (Talk)
 - 11/23/18: Thanksgiving, no lab meeting
 - 11/30/18: 
-- 12/7/18: 
+- 12/7/18: Natasha (Talk)
 - 12/14/18: 
 
 # Spring 2018
