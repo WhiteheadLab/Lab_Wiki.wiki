@@ -6,7 +6,7 @@ Fridays @ 11am
 - 10/12/18: Tony JC (TBA)
 - 10/19/18: Nicole
 - 10/26/18: Elias (Talk)
-- 11/2/18:
+- 11/2/18: Haley (Talk- may not take the whole time)
 - 11/9/18: Matt
 - 11/16/18: Tony (Talk)
 - 11/23/18: Thanksgiving, no lab meeting
