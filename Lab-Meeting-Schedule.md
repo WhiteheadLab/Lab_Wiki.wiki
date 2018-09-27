@@ -12,7 +12,7 @@ Fridays @ 11am
 - 11/23/18: Thanksgiving, no lab meeting
 - 11/30/18: Jane (TBA)
 - 12/7/18: Natasha (Talk)
-- 12/14/18: 
+- 12/14/18: Picasso (TBA)
 
 # Spring 2018
 Tuesdays @ 12pm
