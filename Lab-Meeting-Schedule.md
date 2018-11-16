@@ -3,15 +3,15 @@ Fridays @ 11am
 
 - 9/28/18: Sara (White Abalone Talk-Red Abalone Discussion)
 - 10/5/18: Lisa (Talk)
-- 10/12/18: Tony JC (TBA)
+- 10/12/18: Tony Fire JC
 - 10/19/18: Nicole
 - 10/26/18: Elias (Talk)
 - 11/2/18: Haley (Talk- may not take the whole time)
 - 11/9/18: Matt
-- 11/16/18: Tony (Talk)
+- 11/16/18: Tony (Smoked out)
 - 11/23/18: Thanksgiving, no lab meeting
-- 11/30/18: Jane (TBA)
-- 12/7/18: Natasha (Talk)
+- 11/30/18: Tony (data presentation)
+- 12/7/18: Natasha (data presentation)
 - 12/14/18: Picasso (TBA)
 
 # Spring 2018
