@@ -1,6 +1,6 @@
 Here are some slides from public lectures presented by A. Whitehead
 
-* Presentation at the Sacramento Aquarium Society on December 01 2018 entitled **"Evolutionary Transitions between Marine and Freshwater Environments in Fish"**. It was a ~1hr presentation with lots of fun and engaging interaction with the audience. [Slides](https://github.com/WhiteheadLab/Manuscripts-and-Presentations/blob/master/Sac.Aquarium.Soc%20-%2011.18.pdf).
+* Presentation at the Sacramento Aquarium Society on December 01 2018 entitled **"Evolutionary Transitions between Marine and Freshwater Environments in Fish"**. It was a ~1hr presentation with lots of fun and engaging interaction with the audience. Here are [Slides](https://github.com/WhiteheadLab/Manuscripts-and-Presentations/blob/master/Sac.Aquarium.Soc%20-%2011.18.pdf).
 
 * Presentation at the Woodland Public Library on November 29th 2018 entitled **"Humans as the Earth's Greatest Evolutionary Force"**. It was a 2 hour presentation, with some whiteboard interaction with the audience, including fun and engaging Q&A afterwards. I have to split the presentation in two because the file sizes are large. Here are [Slides.Part1](https://github.com/WhiteheadLab/Manuscripts-and-Presentations/blob/master/Woodland.Public.Library_A.Whitehead_11.18_Part1.pdf) and [Slides.Part2](https://github.com/WhiteheadLab/Manuscripts-and-Presentations/blob/master/Woodland.Public.Library_A.Whitehead_11.18_Part2.pdf)
 
