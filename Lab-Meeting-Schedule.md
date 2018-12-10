@@ -12,7 +12,7 @@ Fridays @ 11am
 - 11/23/18: Thanksgiving, no lab meeting
 - 11/30/18: Tony (data presentation)
 - 12/7/18: Natasha (data presentation)
-- 12/14/18: Picasso (TBA)
+- 12/14/18: Picasso (Paper)(https://www.cell.com/trends/genetics/fulltext/S0168-9525(17)30225-1)
 
 # Spring 2018
 Tuesdays @ 12pm
