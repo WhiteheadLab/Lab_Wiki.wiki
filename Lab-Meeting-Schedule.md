@@ -1,7 +1,7 @@
 # Winter 2019
 Wednesdays @ 12pm 
 
-- 1/9/19: Organizational, paper discussion led by Jane
+- 1/9/19: Organizational. Jane can lead paper discussion if people are interested/there's time
 - 1/16/19:
 - 1/23/19:
 - 1/30/19: Jane (talk)
