@@ -4,7 +4,7 @@ Wednesdays @ 12pm
 - 1/9/19: Organizational, paper discussion led by Jane
 - 1/16/19:
 - 1/23/19:
-- 1/30/19: 
+- 1/30/19: Jane (talk)
 - 2/6/19:
 - 2/13/19:
 - 2/20/19: 
