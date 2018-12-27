@@ -11,7 +11,7 @@ Wednesdays @ 12pm
 - 2/27/19: 
 - 3/6/19: 
 - 3/13/19:
-- 3/20/19: 
+- 3/20/19: Tony (talk)
 
 # Fall 2018
 Fridays @ 11am 
