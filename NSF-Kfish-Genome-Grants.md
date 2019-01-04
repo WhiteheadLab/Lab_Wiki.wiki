@@ -16,7 +16,7 @@ Here is the fourth version of the grant (January 2011), revised based off previo
 * [Version 4](https://github.com/WhiteheadLab/Grants/blob/master/NSF%20Genome%20Proposal%20-%202011-01.pdf)
 * [Version 4 reviews](https://github.com/WhiteheadLab/Grants/blob/master/NSF%20Genome%20Proposal%20-%202011-01%20-%20Reviews.pdf)
 
-Here are a couple of the key papers that emerged from this research
+Here are a few key papers that emerged from this research
 * [Brennan, R.S., T.M. Healy, H.J. Bryant, M.V. La, P.M. Schulte, and A. Whitehead (2018).](https://academic.oup.com/mbe/article/35/11/2639/5068378?guestAccessKey=988c49dc-e055-4dc3-ba16-b0f4a2740233) Integrative population and physiological genomics reveals mechanisms of adaptation in killifish. Molecular Biology & Evolution. 35: 2639-2653.
 * [Whitehead, A., B.W. Clark, M.E. Hahn, and D. Nacci (2017).](http://onlinelibrary.wiley.com/doi/10.1111/eva.12470/abstract) When evolution is the solution to pollution: Key principles, and lessons from rapid repeated adaptation of killifish (Fundulus heteroclitus) populations. Evolutionary Applications
 * [Reid, N.M., C.E. Jackson, D. Gilbert, P. Minx, M.J. Montague, T.H. Hampton, L.W. Helfrich, B.L. King, D. Nacci, N. Aluru, S.I. Karchner, J.K. Colbourne, M.E. Hahn, J.R. Shaw, M.F. Oleksiak, D.L. Crawford, W.C. Warren, and A. Whitehead (2017).](https://whiteheadresearch.files.wordpress.com/2012/05/reid-etal-2017-gbe.pdf) The Atlantic killifish (Fundulus heteroclitus) genome and the landscape of genome variation within a population. Genome Biology & Evolution, 9(3): 659-676
