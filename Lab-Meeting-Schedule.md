@@ -1,13 +1,13 @@
 # Winter 2019
 Wednesdays @ 12pm 
 
-- 1/9/19: Organizational. Jane can lead paper discussion if people are interested/there's time
-- 1/16/19:
-- 1/23/19:
+- 1/9/19: Organizational
+- 1/16/19: Sara
+- 1/23/19: Tony
 - 1/30/19: Jane (talk)
-- 2/6/19:
-- 2/13/19:
-- 2/20/19: 
+- 2/6/19: Nicole (TBD)
+- 2/13/19: Lisa
+- 2/20/19: Jane (paper)
 - 2/27/19: Haley (TBD)
 - 3/6/19: Lisa
 - 3/13/19: Matt (TBD)
