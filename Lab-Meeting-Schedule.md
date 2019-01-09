@@ -2,7 +2,7 @@
 Wednesdays @ 12pm 
 
 - 1/9/19: Organizational
-- 1/16/19: Sara
+- 1/16/19: Jane (paper) & lab safety (Jen)
 - 1/23/19: Tony [DNA fragility in the parallel evolution of pelvic reduction in stickleback fish](http://science.sciencemag.org/content/363/6422/81)
 - 1/30/19: Jane (talk)
 - 2/6/19: Nicole (TBD)
