@@ -4,8 +4,8 @@ Wednesdays @ 12pm
 - 1/9/19: Organizational
 - 1/16/19: Jen (Lab Safety), Jane [An interplay between plasticity and parental phenotype determines impacts of ocean acidification on a reef fish](https://www.nature.com/articles/s41559-017-0428-8)
 - 1/23/19: Tony [DNA fragility in the parallel evolution of pelvic reduction in stickleback fish](http://science.sciencemag.org/content/363/6422/81)
-- 1/30/19: Jane (talk)
-- 2/6/19: Nicole (TBD)
+- 1/30/19: Nicole 
+- 2/6/19: Jane
 - 2/13/19: Lisa
 - 2/20/19: Jane (paper)
 - 2/27/19: Haley (TBD)
