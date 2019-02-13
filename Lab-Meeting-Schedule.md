@@ -7,8 +7,8 @@ Wednesdays @ 12pm
 - 1/30/19: Nicole 
 - 2/6/19: Sara (talk)
 - 2/13/19: Lisa
-- 2/20/19: Jane (paper)
-- 2/27/19: Haley (TBD)
+- 2/20/19: Haley+Natasha+Picasso (paper)
+- 2/27/19: Jane (paper)
 - 3/6/19: Lisa
 - 3/13/19: Matt (TBD)
 - 3/20/19: Tony (talk)
