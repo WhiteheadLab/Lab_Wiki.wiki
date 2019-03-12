@@ -10,7 +10,7 @@ Wednesdays @ 12pm
 - 2/20/19: Haley+Natasha+Picasso (Graduate School Rubric and Resume Workshop)
 - 2/27/19: Jane (paper)
 - 3/6/19: Lisa
-- 3/13/19: Matt (TBD)
+- 3/13/19: Matt [Intro to coalescent simulations](https://github.com/mmosmond/bindr-test)
 - 3/20/19: Tony (talk)
 
 # Fall 2018
