@@ -9,7 +9,7 @@ Wednesdays @ 12pm
 - 2/13/19: Lisa
 - 2/20/19: Haley+Natasha+Picasso (Graduate School Rubric and Resume Workshop)
 - 2/27/19: Jane (paper)
-- 3/6/19: Lisa
+- 3/6/19: Lisa [(progress report) Cross-species DGE analysis in gill epithelium from Fundulus North American killifish following a salinity challenge experiment](https://docs.google.com/presentation/d/1G2HdvnaY7BBpGFbTGw7QF5WrE_vZBIqiNjd-84dlKoE/edit#slide=id.p)
 - 3/13/19: Matt [Intro to coalescent simulations](https://github.com/mmosmond/CoalescentSimulationTutorials)
 - 3/20/19: Tony (talk)
 
