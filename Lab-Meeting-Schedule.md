@@ -9,8 +9,8 @@ Mondays 2-3:30
 - 5/6/2019
 - 5/13/2019: Lisa
 - 5/20/2019: Sara
-- 5/27/2019
-- 6/3/2019
+- 5/27/2019 Memorial Day
+- 6/3/2019 Tony
 
 # Winter 2019
 Wednesdays @ 12pm 
