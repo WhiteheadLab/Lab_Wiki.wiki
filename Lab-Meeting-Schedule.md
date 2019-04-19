@@ -4,7 +4,7 @@ Mondays 2-3:30
 - 4/1/2019: Tony p-value interpretation and RNA-seq interpretation 
 - 4/8/2019: Nicole
 - 4/15/2019: Jane (talk)
-- 4/22/2019: Matt
+- 4/22/2019: Matt (talk)
 - 4/29/2019: Jane (talk)
 - 5/6/2019: Nicole
 - 5/13/2019: Lisa
