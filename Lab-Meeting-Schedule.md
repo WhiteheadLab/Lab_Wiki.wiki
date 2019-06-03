@@ -10,7 +10,7 @@ Mondays 2-3:30
 - 5/13/2019: Lisa ([Research In-progress presentation](https://docs.google.com/presentation/d/1tuoKhLowQG2xKeyFbo_1HvsV-wket2nMiiCU7pSHWIo/edit?usp=sharing))
 - 5/20/2019: Sara
 - 5/27/2019 Memorial Day
-- 6/3/2019 Tony
+- 6/3/2019 Tony ([research project report](https://drive.google.com/file/d/1tikR5J5C-Jej0s3j9lvl6dfHiOYqMJ_n/view?usp=sharing))
 
 # Winter 2019
 Wednesdays @ 12pm 
