@@ -36,7 +36,7 @@ Fridays @ 11am
 - 10/19/18: Nicole
 - 10/26/18: Elias (Talk)
 - 11/2/18: Haley (Talk)
-- 11/9/18: Matt
+- 11/9/18: Matt (Talk)(https://docs.google.com/presentation/d/1_iN0nKdzQGY3k6tOw3k3Zt71Z7GJXpdqelKVfWuI2CM/edit?usp=sharing)
 - 11/16/18: Tony (Smoked out)
 - 11/23/18: Thanksgiving, no lab meeting
 - 11/30/18: Tony (data presentation)
