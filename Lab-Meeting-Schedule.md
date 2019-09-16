@@ -6,11 +6,11 @@ Wednesdays 10-11:30
 - 10/09/2019:
 - 10/16/2019: Nicole Presentation
 - 10/23/2019:
-- 10/30/2019:
-- 11/06/2019:
-- 11/13/2019:
+- 10/30/2019: Jane Presentation
+- 11/06/2019: SETAC
+- 11/13/2019: Jane Paper
 - 11/20/2019: Tony Presentation
-- 11/27/2019:
+- 11/27/2019: Thanksgiving Break
 - 12/04/2019: Tony Paper tbd
 - 12/11/2019:
 
