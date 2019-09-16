@@ -4,7 +4,7 @@ Wednesdays 10-11:30
 - 09/25/2019: welcome back! Share what you got up to this summer and fall quarter plans. Lab business, invited speakers, paper discussion (tbd)
 - 10/02/2019:
 - 10/09/2019:
-- 10/16/2019:
+- 10/16/2019: Nicole Presentation
 - 10/23/2019:
 - 10/30/2019:
 - 11/06/2019:
