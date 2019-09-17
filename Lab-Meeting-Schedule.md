@@ -5,7 +5,7 @@ Wednesdays 10-11:30
 - 10/02/2019:
 - 10/09/2019:
 - 10/16/2019: Nicole Presentation
-- 10/23/2019:
+- 10/23/2019: Haley Presentation
 - 10/30/2019: Jane Presentation
 - 11/06/2019: SETAC
 - 11/13/2019: Jane Paper
