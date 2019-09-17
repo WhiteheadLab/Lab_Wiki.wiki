@@ -12,7 +12,7 @@ Wednesdays 10-11:30
 - 11/20/2019: Tony Presentation
 - 11/27/2019: Thanksgiving Break
 - 12/04/2019: Tony Paper tbd
-- 12/11/2019:
+- 12/11/2019: Sara Presentation
 
 # Spring 2019
 Mondays 2-3:30
