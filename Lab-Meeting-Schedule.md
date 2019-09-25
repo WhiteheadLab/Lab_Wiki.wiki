@@ -2,7 +2,7 @@
 Wednesdays 10-11:30
 
 - 09/25/2019: welcome back! Share what you got up to this summer and fall quarter plans. Lab business, invited speakers, discussion topic: authorship, acknowledgements, conference bias 
-- 10/02/2019: Lab cleaning
+- 10/02/2019: Picasso presentation
 - 10/09/2019: Matt Presentation
 - 10/16/2019: Nicole Presentation
 - 10/23/2019: Haley Presentation
