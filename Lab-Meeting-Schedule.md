@@ -8,7 +8,7 @@ Wednesdays 10-11:30
 - 10/23/2019: Haley Presentation
 - 10/30/2019: Jane Presentation
 - 11/06/2019: SETAC
-- 11/13/2019: Jane Paper
+- 11/13/2019: Melinda Baerwald career talk
 - 11/20/2019: Tony Presentation
 - 11/27/2019: Thanksgiving Break
 - 12/04/2019: Tony Paper tbd
