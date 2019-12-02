@@ -9,9 +9,9 @@ Wednesdays 10-11:30
 - 10/30/2019: Jane Paper: [Two different epigenetic pathways detected in wild three-spined sticklebacks are involved in salinity adaptation](https://www.biorxiv.org/content/10.1101/649574v2.full)
 - 11/06/2019: SETAC
 - 11/13/2019: Melinda Baerwald career talk
-- 11/20/2019: Tony Paper tbd
+- 11/20/2019: Cancelled
 - 11/27/2019: Thanksgiving Break
-- 12/04/2019: Tony Presentation
+- 12/04/2019: Tony Paper tbd
 - 12/11/2019: Sara Presentation
 
 # Spring 2019
