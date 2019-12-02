@@ -11,7 +11,8 @@ Wednesdays 10-11:30
 - 11/13/2019: Melinda Baerwald career talk
 - 11/20/2019: Cancelled
 - 11/27/2019: Thanksgiving Break
-- 12/04/2019: Tony Paper tbd
+- 12/04/2019: Tony Paper: [Among family variation in survival and gene expression uncovers adaptive genetic
+variation in a threatened fish](https://www.biorxiv.org/content/biorxiv/early/2019/08/10/731497.full.pdf)
 - 12/11/2019: Sara Presentation
 
 # Spring 2019
