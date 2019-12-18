@@ -8,7 +8,7 @@ Wednesdays 10-11:30AM
 - 02/05/2020:
 - 02/12/2020: Jane Presentation
 - 02/19/2020:
-- 02/26/2020:
+- 02/26/2020: Nicole Presentation
 - 03/04/2020:
 - 03/11/2020: Tony Presentation
 - 03/18/2020:
