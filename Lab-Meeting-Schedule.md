@@ -11,7 +11,7 @@ Wednesdays 10-11:30AM
 - 02/26/2020: Nicole Presentation
 - 03/04/2020:
 - 03/11/2020: Tony Presentation
-- 03/18/2020:
+- 03/18/2020: Sara Presentation
 
 
 # Fall 2019
