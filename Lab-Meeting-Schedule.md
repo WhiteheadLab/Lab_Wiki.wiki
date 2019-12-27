@@ -1,7 +1,7 @@
 # Winter 2020
 Wednesdays 10-11:30AM
 
-- 01/08/2020: 
+- 01/08/2020: Matt Poster Presentation
 - 01/15/2020:
 - 01/22/2020:
 - 01/29/2020:
