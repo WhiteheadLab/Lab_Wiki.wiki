@@ -3,7 +3,7 @@ Wednesdays 10-11:30AM
 
 - 01/08/2020: Matt Poster Presentation
 - 01/15/2020: Nicole Paper: [Ocean acidification does not impair the behaviour of coral reef fishes](https://www.nature.com/articles/s41586-019-1903-y)
-- 01/22/2020: Tony TBD
+- 01/22/2020: Tony Resume/CV workshop
 - 01/29/2020:Jane practice talk for Grad Slam, workshop on science communication
 - 02/05/2020:
 - 02/12/2020: 
