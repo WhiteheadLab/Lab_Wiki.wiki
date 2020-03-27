@@ -1,3 +1,16 @@
+# Spring 2020
+Wednesdays 10:30-12:00PM (remote video conferencing)
+- 04/01/2020: Sara Presentation
+- 04/08/2020:
+- 04/15/2020:
+- 04/22/2020:
+- 04/29/2020:
+- 05/06/2020: Tony TBD
+- 05/13/2020:
+- 05/20/2020:
+- 05/27/2020:
+- 06/03/2020: Tony Presentation
+
 # Winter 2020
 Wednesdays 10-11:30AM
 
@@ -11,7 +24,7 @@ Wednesdays 10-11:30AM
 - 02/26/2020: Nicole Presentation
 - 03/04/2020: Picasso project talk
 - 03/11/2020: Nicole: picnic day poster brainstorm, Tony developing a career development plan
-- 03/18/2020: Sara Presentation
+- 03/18/2020: Cancelled
 
 
 # Fall 2019
