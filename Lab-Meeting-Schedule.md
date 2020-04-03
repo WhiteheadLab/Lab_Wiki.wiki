@@ -1,7 +1,6 @@
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
-- 04/01/2020: Sara Presentation
-- 04/08/2020:
+- 04/08/2020: Sara Presentation
 - 04/15/2020:
 - 04/22/2020:
 - 04/29/2020: Nicole Practice chalk talk
