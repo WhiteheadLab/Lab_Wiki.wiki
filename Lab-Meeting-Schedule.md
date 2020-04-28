@@ -8,7 +8,7 @@ Wednesdays 10:30-12:00PM (remote video conferencing)
 - 05/13/2020: Sara - cover letter writing
 - 05/20/2020: Nicole TBD
 - 05/27/2020: Jane
-- 06/03/2020: Tony Presentation
+- 06/03/2020: Matt TBD
 
 # Winter 2020
 Wednesdays 10-11:30AM
