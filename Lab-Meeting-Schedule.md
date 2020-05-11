@@ -4,7 +4,7 @@ Wednesdays 10:30-12:00PM (remote video conferencing)
 - 04/15/2020: Website design
 - 04/22/2020: Jane
 - 04/29/2020: Nicole Practice chalk talk
-- 05/06/2020: Tony TBD
+- 05/06/2020: Tony data presentation
 - 05/13/2020: Sara - cover letter writing
 - 05/20/2020: Nicole TBD
 - 05/27/2020: Jane
