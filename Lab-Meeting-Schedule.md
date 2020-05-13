@@ -1,3 +1,7 @@
+# Summer 2020
+Wednesdays 2:30-4:00PM (remote video conferencing)
+- 06/10/2020: 
+
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
 - 04/08/2020: Sara Presentation
