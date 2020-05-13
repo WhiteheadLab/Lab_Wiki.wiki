@@ -2,8 +2,8 @@
 Wednesdays 2:30-4:00PM (remote video conferencing)
 - 06/10/2020: Joanna Lightning Talk, 
 - 06/17/2020: Tony Lightning Talk,
-- 06/24/2020: Nicole Lightning Talk
-- 07/01/2020: 
+- 06/24/2020: Matt Lightning Talk
+- 07/01/2020: Nicole Lightning Talk
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
