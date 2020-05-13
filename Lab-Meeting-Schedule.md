@@ -1,9 +1,9 @@
 # Summer 2020
 Wednesdays 2:30-4:00PM (remote video conferencing)
-- 06/10/2020: 
-- 06/17/2020:
-- 06/24/2020:
-- 07/01/2020:
+- 06/10/2020: Joanna Lightning Talk, 
+- 06/17/2020: Tony Lightning Talk,
+- 06/24/2020: Nicole Lightning Talk
+- 07/01/2020: 
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
@@ -13,9 +13,9 @@ Wednesdays 10:30-12:00PM (remote video conferencing)
 - 04/29/2020: Nicole Practice chalk talk
 - 05/06/2020: Tony data presentation
 - 05/13/2020: Sara - cover letter writing
-- 05/20/2020: Nicole TBD
-- 05/27/2020: Jane
-- 06/03/2020: Matt TBD
+- 05/20/2020: Jane Lightning Talk, Nicole TBD
+- 05/27/2020: Haley + Picasso Lightning Talk, Jane TBD
+- 06/03/2020: Sara Lightning Talk, Matt TBD
 
 # Winter 2020
 Wednesdays 10-11:30AM
