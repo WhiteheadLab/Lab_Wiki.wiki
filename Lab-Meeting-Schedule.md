@@ -1,6 +1,6 @@
 # Summer 2020
 Wednesdays 2:30-4:00PM (remote video conferencing)
-- 06/10/2020: Joanna Lightning Talk, 
+- 06/10/2020: Joanna + Andrew Lightning Talk, 
 - 06/17/2020: Tony Lightning Talk,
 - 06/24/2020: Matt Lightning Talk
 - 07/01/2020: Maddie Lightning Talk
@@ -16,7 +16,7 @@ Wednesdays 10:30-12:00PM (remote video conferencing)
 - 05/13/2020: Sara - cover letter writing
 - 05/20/2020: Jane Lightning Talk, Nicole TBD
 - 05/27/2020: Haley + Picasso Lightning Talk, Jane TBD
-- 06/03/2020: Sara Lightning Talk, Matt TBD
+- 06/03/2020: Sara + Jen Lightning Talk, Matt TBD
 
 # Winter 2020
 Wednesdays 10-11:30AM
