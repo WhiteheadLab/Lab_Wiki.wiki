@@ -15,7 +15,7 @@ Wednesdays 10:30-12:00PM (remote video conferencing)
 - 05/06/2020: Tony data presentation
 - 05/13/2020: Sara - cover letter writing
 - 05/20/2020: Jane Lightning Talk, Nicole TBD
-- 05/27/2020: Haley + Picasso Lightning Talk, Jane TBD
+- 05/27/2020: Haley + Picasso Lightning Talk, Jane: [Evolution, not transgenerational plasticity, explains the adaptive divergence of acorn ant thermal tolerance across an urban–rural temperature cline](https://onlinelibrary.wiley.com/doi/full/10.1111/eva.12826)
 - 06/03/2020: Sara + Jen Lightning Talk, Matt TBD
 
 # Winter 2020
