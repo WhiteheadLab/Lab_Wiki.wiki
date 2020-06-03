@@ -1,10 +1,10 @@
 # Summer 2020
 Tuesday 12:00-1:30PM (remote video conferencing)
-- 06/10/2020: Joanna + Andrew Lightning Talk, 
-- 06/17/2020: Tony Lightning Talk,
-- 06/24/2020: Matt Lightning Talk
-- 07/01/2020: Maddie Lightning Talk
-- 07/08/2020: Nicole Lightning Talk
+- 06/09/2020: Joanna + Andrew Lightning Talk, 
+- 06/16/2020: Tony Lightning Talk,
+- 06/23/2020: Matt Lightning Talk
+- 06/30/2020: Maddie Lightning Talk
+- 07/07/2020: Nicole Lightning Talk
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
