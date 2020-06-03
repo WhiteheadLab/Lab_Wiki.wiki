@@ -1,5 +1,5 @@
 # Summer 2020
-Wednesdays 2:30-4:00PM (remote video conferencing)
+Tuesday 12:00-1:30PM (remote video conferencing)
 - 06/10/2020: Joanna + Andrew Lightning Talk, 
 - 06/17/2020: Tony Lightning Talk,
 - 06/24/2020: Matt Lightning Talk
