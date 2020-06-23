@@ -5,6 +5,10 @@ Wednesday 11:00-12:30PM (remote video conferencing)
 - 06/24/2020: Matt Lightning Talk
 - 07/01/2020: Maddie Lightning Talk
 - 07/08/2020: Nicole Lightning Talk
+- 07/15/2020: 
+- 07/22/2020: Sara lightning talk
+- 07/29/2020:
+- 08/05/2020: Sara presentation
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
