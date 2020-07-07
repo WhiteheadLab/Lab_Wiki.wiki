@@ -4,12 +4,12 @@ Wednesday 11:00-12:30PM (remote video conferencing)
 - 06/17/2020: Tony & Andrew Lightning Talk,
 - 06/24/2020: Matt Lightning Talk, Tony: [The need for an evolutionary approach to ecotoxicology](https://www.nature.com/articles/s41559-020-1194-6) & 
  [Genome editing retraces the evolution of toxin resistance in the monarch butterfly](https://www.nature.com/articles/s41586-019-1610-8)
-- 07/01/2020: Maddie Lightning Talk
-- 07/08/2020: 
-- 07/15/2020: Nicole Lightning Talk
-- 07/22/2020: Sara lightning talk
-- 07/29/2020:
-- 08/05/2020: Sara presentation
+- 07/01/2020: Cancelled
+- 07/08/2020: Maddie Lightning Talk. Everyone gives brief summer research updates
+- 07/15/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
+- 07/22/2020: Sara lightning talk, Joanna Professional Development: website building
+- 07/29/2020: Matt Professional Development: Science writing
+- 08/05/2020: Sara presentation 
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
