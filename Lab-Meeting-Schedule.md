@@ -1,5 +1,5 @@
 # Summer 2020
-Wednesday 11:00-12:30PM (remote video conferencing)
+Wednesday 11:30-12:30PM (remote video conferencing)
 - 06/09/2020: Joanna Lightening Talk, Diversity Discussion 
 - 06/17/2020: Tony & Andrew Lightning Talk,
 - 06/24/2020: Matt Lightning Talk, Tony: [The need for an evolutionary approach to ecotoxicology](https://www.nature.com/articles/s41559-020-1194-6) & 
