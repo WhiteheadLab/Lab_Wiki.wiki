@@ -6,10 +6,10 @@ Wednesday 11:30-12:30PM (remote video conferencing)
  [Genome editing retraces the evolution of toxin resistance in the monarch butterfly](https://www.nature.com/articles/s41586-019-1610-8)
 - 07/01/2020: Cancelled
 - 07/08/2020: Maddie Lightning Talk. Lab members give updates on their summer research 
-- 07/15/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
-- 07/22/2020: Sara lightning talk, Joanna Professional Development: website building
-- 07/29/2020: Matt Professional Development: Science writing
-- 08/05/2020: Sara presentation 
+- 07/15/2020: Cancelled
+- 07/22/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
+- 07/29/2020: Sara lightning talk, Joanna Professional Development: website building
+- 08/05/2020:  Matt Professional Development: Science writing
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
