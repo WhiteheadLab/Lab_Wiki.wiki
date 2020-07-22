@@ -1,5 +1,5 @@
 # Summer 2020
-Wednesday 11:30-12:30PM (remote video conferencing)
+Wednesday 11:30-1:00PM (remote video conferencing)
 - 06/09/2020: Joanna Lightening Talk, Diversity Discussion 
 - 06/17/2020: Tony & Andrew Lightning Talk,
 - 06/24/2020: Matt Lightning Talk, Tony: [The need for an evolutionary approach to ecotoxicology](https://www.nature.com/articles/s41559-020-1194-6) & 
@@ -8,8 +8,8 @@ Wednesday 11:30-12:30PM (remote video conferencing)
 - 07/08/2020: Maddie Lightning Talk. Lab members give updates on their summer research 
 - 07/15/2020: Cancelled
 - 07/22/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
-- 07/29/2020: Sara lightning talk, Joanna Professional Development: website building
-- 08/05/2020: Jane lightening talk, Matt Professional Development: Science writing
+- 07/29/2020: Joanna Professional Development: website building
+- 08/05/2020: Matt Professional Development: Science writing
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
