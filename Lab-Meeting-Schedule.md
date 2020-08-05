@@ -8,8 +8,8 @@ Wednesday 11:30-1:00PM (remote video conferencing)
 - 07/08/2020: Maddie Lightning Talk. Lab members give updates on their summer research 
 - 07/15/2020: Cancelled
 - 07/22/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
-- 07/29/2020: Joanna Professional Development: website building
-- 08/05/2020: Matt Professional Development: Science writing
+- 07/29/2020: Cancelled
+- 08/05/2020: Matt (may include some Professional Development: Science writing)
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
