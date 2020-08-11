@@ -9,7 +9,13 @@ Wednesday 11:30-1:00PM (remote video conferencing)
 - 07/15/2020: Cancelled
 - 07/22/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
 - 07/29/2020: Cancelled
-- 08/05/2020: Matt (may include some Professional Development: Science writing)
+- 08/26/2020: Matt (Professional Development: Science writing)
+- 09/02/2020: Joanna: project talk
+- 09/09/2020: Joe: project talk
+- 09/16/2020: Nicole: Professional development: Dr. Karla Heidelberg 
+- 09/23/2020: Tony: TBD
+- 09/30/2020: Maddie: project talk
+ 
 
 # Spring 2020
 Wednesdays 10:30-12:00PM (remote video conferencing)
