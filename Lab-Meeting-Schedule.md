@@ -9,7 +9,7 @@ Wednesday 11:30-1:00PM (remote video conferencing)
 - 07/15/2020: Cancelled
 - 07/22/2020: Nicole: Lightning Talk, Joe: Diversity and Inclusion
 - 07/29/2020: Cancelled
-- 08/26/2020: Matt: TBA!
+- 08/26/2020: Matt: [evolving fish project](https://docs.google.com/presentation/d/1OubDg-qYGt0GI5ScMUaKom1i2SXmE3PR5R23n-LUN8U/edit?usp=sharing)
 - 09/02/2020: Joanna: project talk
 - 09/09/2020: Joe: project talk
 - 09/16/2020: Nicole: Professional development: Dr. Karla Heidelberg 
