@@ -1,3 +1,17 @@
+# Fall 2020
+Fridays 11:00AM-12:30PM (remote video conferencing)
+- 10/09/2020: Nicole - Project/data presentation
+- 10/16/2020:
+- 10/23/2020:
+- 10/30/2020:
+- 11/06/2020:
+- 11/13/2020:
+- 11/20/2020:
+- 11/27/2020: Thanksgiving Break
+- 12/04/2020:
+- 12/11/2020:
+
+
 # Summer 2020
 Wednesday 11:30-1:00PM (remote video conferencing)
 - 06/09/2020: Joanna Lightening Talk, Diversity Discussion 
