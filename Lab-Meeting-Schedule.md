@@ -8,7 +8,7 @@ Fridays 11:00AM-12:30PM (remote video conferencing)
 - 11/13/2020: Joe - TBD
 - 11/20/2020:
 - 11/27/2020: Thanksgiving Break
-- 12/04/2020: Tony - TBD
+- 12/04/2020: Tony G. - TBD
 - 12/11/2020:
 
 
