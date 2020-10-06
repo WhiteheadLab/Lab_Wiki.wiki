@@ -3,7 +3,7 @@ Fridays 11:00AM-12:30PM (remote video conferencing)
 - 10/09/2020: Nicole - Project/data presentation
 - 10/16/2020:
 - 10/23/2020:
-- 10/30/2020:
+- 10/30/2020: Jane - exit seminar
 - 11/06/2020: Joanna - Websites
 - 11/13/2020: Joe - TBD
 - 11/20/2020: Matt - space trees
