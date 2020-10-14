@@ -9,7 +9,7 @@ Fridays 11:00AM-12:30PM (remote video conferencing)
 - 11/20/2020: Matt - space trees
 - 11/27/2020: Thanksgiving Break
 - 12/04/2020: Tony G. - TBD
-- 12/11/2020:
+- 12/11/2020: Tony T. - Rotation talk & previous work
 
 
 # Summer 2020
