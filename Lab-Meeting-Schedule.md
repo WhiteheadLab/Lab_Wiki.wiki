@@ -2,7 +2,8 @@
 Fridays 11:00AM-12:30PM (remote video conferencing)
 - 10/09/2020: Lab personnel policy; Nicole - Practice poster lightning talk
 - 10/16/2020: CANCELED (delta smelt experiment)
-- 10/23/2020:
+- 10/23/2020: Nicole - Paper: [Developmental exposure to Pb2+ induces transgenerational changes
+to zebrafish brain transcriptome](https://pharmacology.med.wayne.edu/pdfs/journal.pdf)
 - 10/30/2020: Jane - exit seminar
 - 11/06/2020: Joanna - Websites
 - 11/13/2020: Joe - TBD
