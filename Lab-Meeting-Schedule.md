@@ -5,7 +5,7 @@ Fridays 11:00AM-12:30PM (remote video conferencing)
 - 10/23/2020: Updates on accomplishments, struggles, plans; Writing lab code of conduct
 - 10/30/2020: Jane - exit seminar
 - 11/06/2020: Joanna - Website Design: https://docs.google.com/document/d/1ZwXvWm4JnqmL2KSQVoKbiRez-KeHrNIzOdpYMkXi_eI/edit?usp=sharing
-- 11/13/2020: Joe - TBD
+- 11/13/2020: Joe - Herring updates and introduction to killifish gene expression evolution project 
 - 11/20/2020: Matt - space trees
 - 11/27/2020: Thanksgiving Break
 - 12/04/2020: Tony G. - TBD
