@@ -8,7 +8,7 @@ Fridays 11:00AM-12:30PM (remote video conferencing)
 - 11/13/2020: Joe - Herring updates and introduction to killifish gene expression evolution project 
 - 11/20/2020: Matt - space trees
 - 11/27/2020: Thanksgiving Break
-- 12/04/2020: Tony G. - TBD
+- 12/04/2020: Tony G. - [Adaptive and maladaptive expression plasticity underlying herbicide resistance in an agricultural weed](https://www.biorxiv.org/content/10.1101/2020.09.25.313650v1.full.pdf)
 - 12/11/2020: Tony T. - Rotation talk & previous work
 
 
