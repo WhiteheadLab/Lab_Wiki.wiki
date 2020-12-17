@@ -1,5 +1,6 @@
 # Winter 2021
 Mondays 10:00AM-12:00PM (remote video conferencing)
+
 Wednesdays 2:00-3:30pm during weeks with Monday holidays
 - 01/04/2021:
 - 01/11/2021:
