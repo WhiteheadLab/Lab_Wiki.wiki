@@ -1,3 +1,18 @@
+# Winter 2021
+Mondays 10:00AM-12:00PM (remote video conferencing)
+Wednesdays 2:00-3:30pm during weeks with Monday holidays
+-01/04/2021:
+-01/11/2021:
+-01/20/2021 (WED 2-3:30):
+-01/25/2021:
+-02/01/2021:
+-02/08/2021:
+-02/17/2021 (WED 2-3:30):
+-02/22/2021:
+-03/01/2021:
+-03/08/2021:
+
+
 # Fall 2020
 Fridays 11:00AM-12:30PM (remote video conferencing)
 - 10/09/2020: Lab personnel policy; Nicole - Practice poster lightning talk
