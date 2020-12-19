@@ -11,7 +11,7 @@ Wednesdays 2:00-3:30pm during weeks with Monday holidays
 - 02/17/2021 (WED 2-3:30):
 - 02/22/2021:
 - 03/01/2021:
-- 03/08/2021: Tony TBD
+- 03/08/2021: Tony G TBD
 
 
 # Fall 2020
