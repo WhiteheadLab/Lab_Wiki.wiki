@@ -6,7 +6,7 @@ Wednesdays 2:00-3:30pm during weeks with Monday holidays
 - 01/11/2021: Joanna (Websites Round 2)
 - 01/20/2021 (WED 2-3:30):
 - 01/25/2021:
-- 02/01/2021: Joe TBD
+- 02/01/2021: Joe: Paper discussion on "Ecological adaptation in Atlantic herring is associated with large shifts in allele frequencies at hundreds of loci" followed by an analysis of eLife's open access reviews. Paper [here](https://elifesciences.org/articles/61076) and its reviews [here](https://elifesciences.org/articles/61076#sa1)
 - 02/08/2021:
 - 02/17/2021 (WED 2-3:30):
 - 02/22/2021:
