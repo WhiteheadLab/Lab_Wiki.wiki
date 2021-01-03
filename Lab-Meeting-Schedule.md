@@ -2,7 +2,7 @@
 Mondays 10:00AM-12:00PM (remote video conferencing)
 
 Wednesdays 2:00-3:30pm during weeks with Monday holidays
-- 01/04/2021:
+- 01/04/2021: Catch up & discuss goals for the quarter
 - 01/11/2021: Joanna (Websites Round 2)
 - 01/20/2021 (WED 2-3:30):
 - 01/25/2021:
