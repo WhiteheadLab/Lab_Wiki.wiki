@@ -10,7 +10,7 @@ Wednesdays 2:00-3:30pm during weeks with Monday holidays
 - 02/08/2021: Tony T. - Rotation talk
 - 02/17/2021 (WED 2-3:30):
 - 02/22/2021:
-- 03/01/2021:
+- 03/01/2021: Melina - Research talk
 - 03/08/2021: Tony G TBD
 
 
