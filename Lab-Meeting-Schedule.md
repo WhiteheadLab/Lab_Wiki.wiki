@@ -1,14 +1,14 @@
 # Winter 2021
 Mondays 10:00AM-12:00PM (remote video conferencing)
 
-Wednesdays 2:00-3:30pm during weeks with Monday holidays
+Wednesdays during weeks with Monday holidays
 - 01/04/2021: Catch up & discuss goals for the quarter
 - 01/11/2021: Joanna (Websites Round 2)
 - 01/20/2021 (WED 2-3:30): Career talk with Dr. Tracie Baker
 - 01/25/2021: Paper Discussions: Week 1 papers and discussion questions found on here: https://rcn-ecs.github.io/2021_readings/
 - 02/01/2021: Joe: Paper discussion on "Ecological adaptation in Atlantic herring is associated with large shifts in allele frequencies at hundreds of loci" followed by an analysis of eLife's open access reviews. Paper [here](https://elifesciences.org/articles/61076) and its reviews [here](https://elifesciences.org/articles/61076#sa1)
 - 02/08/2021: Tony T. - Rotation talk
-- 02/17/2021 (WED 2-3:30):
+- 02/17/2021 (WED 5:15pm): Jane - Policy fellowship
 - 02/22/2021: Nicole TBD
 - 03/01/2021: Melina - Research talk
 - 03/08/2021: Tony G TBD
