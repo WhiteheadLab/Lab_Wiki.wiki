@@ -1,3 +1,17 @@
+# Spring 2021
+Wednesdays 10:00AM-12:00PM (remote video conferencing)
+-03/31/2021: Catch up & discuss goals for the quarter
+-04/07/2021:
+-04/14/2021:
+-04/21/2021:
+-04/28/2021:
+-05/05/2021:
+-05/12/2021:
+-05/19/2021:
+-05/26/2021:
+-06/02/2021:
+
+
 # Winter 2021
 Mondays 10:00AM-12:00PM (remote video conferencing)
 
