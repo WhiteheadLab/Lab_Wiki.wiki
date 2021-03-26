@@ -9,7 +9,7 @@ Wednesdays 10:00AM-12:00PM (remote video conferencing)
 - 05/12/2021:
 - 05/19/2021:
 - 05/26/2021:
-- 06/02/2021:
+- 06/02/2021: Tony G TBD
 
 
 # Winter 2021
@@ -25,7 +25,7 @@ Wednesdays during weeks with Monday holidays
 - 02/17/2021 (WED 5:15pm): Jane - Policy fellowship
 - 02/22/2021: Nicole TBD
 - 03/01/2021: Melina - Research talk
-- 03/08/2021: Tony G TBD
+- 03/08/2021: Tony G Research Talk
 
 
 # Fall 2020
