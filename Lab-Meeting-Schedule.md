@@ -6,7 +6,7 @@ Wednesdays 10:00AM-12:00PM (remote video conferencing)
 - 04/21/2021:
 - 04/28/2021:
 - 05/05/2021: Joanna - Project updates
-- 05/12/2021:
+- 05/12/2021: Tony T - Lit review: Pleiotropic effects of estrogen exposure in fish
 - 05/19/2021: Nicole - Asking Different Questions Program
 - 05/26/2021: Melina
 - 06/02/2021: Tony G TBD
@@ -23,7 +23,7 @@ Wednesdays during weeks with Monday holidays
 - 02/01/2021: Joe: Paper discussion on "Ecological adaptation in Atlantic herring is associated with large shifts in allele frequencies at hundreds of loci" followed by an analysis of eLife's open access reviews. Paper [here](https://elifesciences.org/articles/61076) and its reviews [here](https://elifesciences.org/articles/61076#sa1)
 - 02/08/2021: Tony T. - Rotation talk
 - 02/17/2021 (WED 5:15pm): Jane - Policy fellowship
-- 02/22/2021: Nicole TBD
+- 02/22/2021: Nicole - Transgenerational Inheritance
 - 03/01/2021: Melina - Research talk
 - 03/08/2021: Tony G Research Talk
 
