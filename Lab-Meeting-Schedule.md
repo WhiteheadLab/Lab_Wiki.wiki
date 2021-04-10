@@ -1,7 +1,7 @@
 # Spring 2021
 Wednesdays 10:00AM-12:00PM (remote video conferencing)
 - 04/07/2021: Joe - Project updates
-- 04/14/2021: 
+- 04/14/2021: Lightning journal club
 - 04/21/2021: Maddie - Project or paper discussion
 - 04/28/2021:
 - 05/05/2021: Joanna - Project updates
