@@ -5,7 +5,7 @@ Wednesdays 10:00AM-12:00PM (remote video conferencing)
 - 04/21/2021: Maddie - Project or paper discussion
 - 04/28/2021: Professional Development: Joe's job interview experience and LinkedIn sharing
 - 05/05/2021: Joanna - Project updates
-- 05/12/2021: Tony T - Lit review: Pleiotropic effects of estrogen exposure in fish
+- 05/12/2021: Tony T - Lit review | Plans for the summer
 - 05/19/2021: Nicole - Asking Different Questions Program
 - 05/26/2021: Melina - Article/chapter discussion (integrating environmental justice concerns into environmental health sciences practices)
 - 06/02/2021: Tony G TBD
