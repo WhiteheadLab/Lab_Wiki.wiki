@@ -1,6 +1,6 @@
 # Fall 2021
 Thursdays 12:30-2:30PM
-- 09/30/2021:
+- 09/30/2021: Tony T - Personal Websites and Task management/ Organization
 - 10/14/2021: Nicole - Summer data presentation
 - 10/28/2021: Tony G. - Pac herring embryonic oil exposure updates (with halloween heatmaps) 
 - 11/04/2021:
