@@ -2,7 +2,7 @@
 Thursdays 12:30-2:30PM
 - 09/30/2021:
 - 10/14/2021: Nicole - Summer data presentation
-- 10/28/2021:
+- 10/28/2021: Tony G. - Pac herring embryonic oil exposure project updates 
 - 11/04/2021:
 - 11/18/2021:
 - 12/02/2021:
