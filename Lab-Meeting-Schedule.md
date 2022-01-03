@@ -1,7 +1,7 @@
 # Winter 2022
 Wednesdays 12:30-2:30PM
 - 01/05/2022: Catch up & discuss goals for the quarter
-- 01/12/2022:
+- 01/12/2022: Joanna - Take-homes messages from the class "Professional Academic Development"
 - 01/26/2022: Tony T- T32 Proposal Overview (K.mar as a model to inform human health) 
 - 02/09/2022:
 - 02/23/2022: Uzezi - TBD
