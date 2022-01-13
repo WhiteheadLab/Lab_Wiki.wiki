@@ -4,7 +4,7 @@ Wednesdays 12:30-2:30PM
 - 01/12/2022: Joanna - Take-homes messages from the class "Professional Academic Development"
 - 01/26/2022: Tony T- T32 Proposal Overview (K.mar as a model to inform human health) 
 - 02/09/2022: Tony G - TBD
-- 02/23/2022: Uzezi - TBD
+- 02/23/2022: Uzezi - Personal websites 
 - 03/09/2022: Nicole - TBD
 
 # Fall 2021
