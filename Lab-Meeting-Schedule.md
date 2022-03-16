@@ -1,7 +1,7 @@
 # Spring 2022
 Mondays 3:00-5:00 PM
-- 03/28/2022: Catch up & discuss goals for the quarter
-- 04/04/2022: Tony T - Rivulus show and tell (Earley Lab Visit) 
+- 03/28/2022: Catch up & discuss goals for the quarter / Tony T - Rivulus show and tell (Earley Lab Visit)
+- 04/04/2022: TBD 
 - 04/18/2022: TBD 
 - 05/02/2022: TBD
 - 05/16/2022: TBD 
