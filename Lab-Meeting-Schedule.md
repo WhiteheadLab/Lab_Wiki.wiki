@@ -5,7 +5,7 @@ Mondays 3:00-5:00 PM
 - 04/18/2022: TBD 
 - 05/02/2022: TBD
 - 05/16/2022: TBD 
-- 03/23/2022: TBD
+- 05/23/2022: Uzezi - TBD
 
 # Winter 2022
 Wednesdays 12:30-2:30PM
