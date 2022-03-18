@@ -4,7 +4,7 @@ Mondays 3:00-5:00 PM
 - 04/04/2022: TBD 
 - 04/18/2022: TBD 
 - 05/02/2022: TBD
-- 05/16/2022: TBD 
+- 05/16/2022: Nicole - TBD
 - 05/23/2022: Uzezi - TBD
 
 # Winter 2022
@@ -14,7 +14,7 @@ Wednesdays 12:30-2:30PM
 - 01/26/2022: Tony T- T32 Proposal Overview (K.mar as a model to inform human health) 
 - 02/09/2022: Tony G - TBD
 - 02/23/2022: Uzezi - Personal websites 
-- 03/09/2022: Nicole - TBD
+- 03/09/2022: Nicole - Winter RI trip + how to use EthoVision to track & analyze behavior data
 
 # Fall 2021
 Thursdays 12:30-2:30PM
