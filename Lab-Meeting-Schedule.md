@@ -1,8 +1,8 @@
 # Spring 2022
 Mondays 3:00-5:00 PM
-- 03/28/2022: Catch up & discuss goals for the quarter | Tony T - Rivulus show and tell (if there is enough time) 
-- 04/04/2022: TBD 
-- 04/18/2022: TBD 
+- 03/28/2022: Catch up & discuss goals for the quarter  
+- 04/04/2022: Tony T - Rivulus show and tell | Pilot experiment and plans for first fish colony
+- 04/18/2022: Kaho - TBD
 - 05/02/2022: TBD
 - 05/16/2022: Nicole - TBD
 - 05/23/2022: Uzezi - TBD
