@@ -2,7 +2,7 @@
 Mondays 3:00-5:00 PM
 - 03/28/2022: Catch up & discuss goals for the quarter  
 - 04/04/2022: Tony T - Pilot experiment and plans for Rivulus colony
-- 04/18/2022: Kaho - TBD
+- 04/18/2022: Brief lab safety; Kaho - TBD
 - 05/02/2022: Tony G - TBD
 - 05/16/2022: Nicole - TBD
 - 05/23/2022: Uzezi - TBD
